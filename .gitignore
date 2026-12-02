@@ -5,3 +5,4 @@ dist/
 *token*
 .DS_Store
 Thumbs.db
+__pycache__/

@@ -1,0 +1,98 @@
+{
+  "articleId": "v1n1-editorial",
+  "lang": "es",
+  "status": "draft",
+  "items": [
+    {
+      "q": "¿Cuál es la tesis principal del editorial?",
+      "a": "Que el método de Palladio puede leerse como un sistema temprano y bien documentado de reglas de producción explícitas, comparable a un conjunto de datos curado, pero que la analogía con la IA generativa se rompe en la licencia: una desviación de la regla motivada por una circunstancia y atribuible a un juicio, nunca una fluctuación estadística sin causa.",
+      "refs": [
+        "p-009",
+        "p-034",
+        "p-040"
+      ]
+    },
+    {
+      "q": "¿Por qué el título llama a Palladio «el primer algoritmo»?",
+      "a": "De manera deliberadamente provocadora. Palladio no fue ni el único ni el primero en proyectar con reglas explícitas (Vignola y, más tarde, Durand fueron aún más prescriptivos). Lo que hace ejemplar su caso es que regla, sistema proporcional y variación motivada coexisten en un único corpus documentado por tratado, dibujos y edificios, y por eso se convirtió en el campo de pruebas de la investigación en diseño computacional.",
+      "refs": [
+        "p-015",
+        "p-016",
+        "p-022"
+      ]
+    },
+    {
+      "q": "¿En qué sentido se parece el tratado a un conjunto de datos?",
+      "a": "Palladio no inventa sus reglas: las extrae, selecciona y normaliza a partir de un corpus preexistente de fuentes antiguas, levantamientos y precedentes. Como mostraron Wittkower y Carpo, el resultado es una versión seleccionada de la Antigüedad, del mismo modo que un conjunto de datos de entrenamiento nunca es una muestra neutral de la realidad.",
+      "refs": [
+        "p-016",
+        "p-017"
+      ]
+    },
+    {
+      "q": "¿Dónde deja de funcionar la analogía entre tratado y conjunto de datos?",
+      "a": "En dos puntos. Primero, la escala y la autoría: un tratado lo selecciona un autor que responde de él, mientras que conjuntos de datos como LAION-5B agregan miles de millones de pares extraídos de la web de los que nadie responde por completo. Segundo, y de manera decisiva, la variación: en Palladio una desviación tiene una causa declarada; en un modelo generativo procede de un muestreo estocástico.",
+      "refs": [
+        "p-018",
+        "p-033",
+        "p-034"
+      ]
+    },
+    {
+      "q": "¿Qué es la Gramática palladiana?",
+      "a": "Una gramática de formas publicada por George Stiny y William J. Mitchell en 1978: un conjunto de reglas explícitas y paramétricas que genera las plantas de las villas palladianas, empezando por la Villa Malcontenta. Desplaza la idea de estilo de un repertorio de formas a un sistema de transformaciones.",
+      "refs": [
+        "p-014",
+        "p-023",
+        "p-024",
+        "p-025"
+      ]
+    },
+    {
+      "q": "¿Qué son el corpus histórico, el lenguaje generativo y el espacio de diseño?",
+      "a": "Tres niveles anidados: los edificios que Palladio realizó efectivamente; las configuraciones que admite la gramática (por ejemplo, diez plantas sobre una retícula de 3 × 3 y 220 sobre una de 5 × 3); y todas las configuraciones que pueden obtenerse combinando las reglas. La distancia entre lo construido y lo que podría generarse es el lugar donde opera el juicio.",
+      "refs": [
+        "l-001",
+        "l-002",
+        "l-003",
+        "p-027",
+        "p-029"
+      ]
+    },
+    {
+      "q": "¿Por qué se describe el dibujo como instrumento de pensamiento y no como una técnica?",
+      "a": "Siguiendo los lineamenta de Alberti, la Carta a León X de Rafael y a Robin Evans, el dibujo de arquitectura es medible y verificable, y produce conocimiento: su dimensión eidética hace visible un pensamiento aún sin formar, y su función heurística revela relaciones que el proyectista no había previsto, dentro de una hipótesis que se está poniendo a prueba.",
+      "refs": [
+        "p-011",
+        "p-012",
+        "p-013"
+      ]
+    },
+    {
+      "q": "¿Qué dice la investigación reciente sobre los modelos de IA y los edificios palladianos?",
+      "a": "Un experimento de 2025 pidió a GPT-4o y a Claude 3.5 Sonnet que sintetizaran en 3D la Villa Rotonda y el Palazzo Porto a partir de los Quattro libri: ambos generaron las partes, pero tuvieron dificultades para ensamblarlas según las relaciones espaciales requeridas. Lo que falta es el control sobre las relaciones, que es exactamente lo que una gramática hace explícito.",
+      "refs": [
+        "p-036"
+      ]
+    },
+    {
+      "q": "¿Qué protocolo crítico propone el editorial?",
+      "a": "Cinco criterios para evaluar los resultados generativos: procedencia (modelo, datos, prompts y parámetros, exigida también por el Reglamento europeo de IA, art. 50); regla; medida en planta, alzado y sección; desviación documentada y motivada; y responsabilidad explícita de un autor sobre la decisión final.",
+      "refs": [
+        "p-038",
+        "l-004",
+        "l-005",
+        "l-006",
+        "l-007",
+        "l-008"
+      ]
+    },
+    {
+      "q": "¿En qué consiste la inversión pedagógica?",
+      "a": "Los estudiantes parten del dibujo y no de la imagen generada: levantan, redibujan y formalizan las reglas de un caso palladiano, y después usan la IA para producir variantes que se verifican con el protocolo. Lo que se evalúa es el dosier de juicio que acompaña a cada variante, de modo que la IA se convierte en un sparring partner y no en un sustituto.",
+      "refs": [
+        "p-039"
+      ]
+    }
+  ]
+}

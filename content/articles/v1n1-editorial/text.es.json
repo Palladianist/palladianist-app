@@ -1,0 +1,367 @@
+{
+  "articleId": "v1n1-editorial",
+  "lang": "es",
+  "source": "text.en.json",
+  "translation": {
+    "method": "AI-assisted (Claude) con glossario disciplinare (content/glossary.json)",
+    "status": "draft",
+    "reviewedBy": null,
+    "reviewedOn": null
+  },
+  "translationNotes": "Borrador de traducción asistida por IA, pendiente de revisión por un hablante nativo. Puntos a decidir: (1) el glosario fija «Los cuatro libros de arquitectura»; la edición española habitual usa «Los cuatro libros de la arquitectura». (2) En el original EN, p-007 contiene «includes with a contribution» y «::», corregidos en la traducción. (3) «Baldassare Castiglione» se mantiene como en el original. (4) «proyecto» se usa para el proyecto arquitectónico y «diseño» para design space, computational/generative design.",
+  "title": "Palladio. El primer algoritmo. Regla, conjunto de datos y el mito del origen humanista del proyecto",
+  "abstract": [
+    "Este ensayo propone una lectura deliberadamente provocadora del método de Palladio como uno de los primeros ejemplos históricamente documentados, y ciertamente el más estudiado en la investigación computacional, de un sistema proyectual basado en reglas de producción explícitas, formalizado desde 1978 como gramática generativa de formas (<em>shape grammar</em>). A partir de la analogía estructural entre tratado y conjunto de datos, el ensayo identifica el punto en el que la comparación se interrumpe: la licencia, entendida como desviación razonada respecto de la regla, que en el método de Palladio es siempre un acto interpretativo trazable y nunca una fluctuación estadística sin causa discernible. Sobre esta base, sostiene que el dibujo, en la tradición humanista, funciona como instrumento cognitivo eidético y heurístico, irreducible a un mero resultado. Concluye proponiendo un protocolo crítico para el uso de sistemas generativos y una inversión pedagógica, ambos fundados en la trazabilidad del juicio.",
+    "Dedicado al tema <em>Universal Knowledge in the Age of AI</em>, este número inaugural reúne contribuciones teóricas, históricas, críticas y proyectuales que examinan el legado de Palladio a través de las relaciones entre conocimiento universal y tradiciones locales, método clásico e innovación tecnológica, y regla y variación, tomando el dibujo, la medida y la representación como instrumentos críticos."
+  ],
+  "keywords": [
+    "Andrea Palladio",
+    "inteligencia artificial generativa",
+    "epistemología del dibujo",
+    "eidética arquitectónica",
+    "representación digital"
+  ],
+  "blocks": [
+    {
+      "id": "h-01",
+      "type": "heading",
+      "level": 2,
+      "text": "Introducción"
+    },
+    {
+      "id": "p-001",
+      "type": "paragraph",
+      "text": "El proyecto <em>Palladianist</em> nace de la convicción de que el legado de Vitruvio y de Andrea Palladio no pertenece al pasado, sino que ofrece uno de los marcos teóricos más sólidos para interpretar las transformaciones culturales y tecnológicas del presente. En una época dominada por la automatización de los procesos cognitivos, la producción algorítmica de imágenes y la creciente desmaterialización de la experiencia proyectual, es necesario redefinir con decisión los paradigmas del conocimiento arquitectónico y de la cultura del proyecto. Vitruvio entendió que la arquitectura es una disciplina fundada en la relación entre técnica, conocimiento y responsabilidad cívica. Palladio tradujo este legado en un método universal, haciendo del dibujo un instrumento de conocimiento, de la representación una tecnología cultural y de la difusión del saber un acto de transformación social. <em>I quattro libri dell’architettura</em> (Los cuatro libros de arquitectura) no fueron solo un tratado, sino una infraestructura intelectual para construir una nueva idea del mundo."
+    },
+    {
+      "id": "p-002",
+      "type": "paragraph",
+      "text": "Hoy, en la era de la inteligencia artificial, nos enfrentamos a una responsabilidad comparable. Las tecnologías emergentes están cambiando radicalmente la forma en que producimos imágenes, interpretamos datos, transmitimos el conocimiento y concebimos el proyecto. Ante esta transformación, el riesgo no es solo técnico, sino cultural: reducir el pensamiento crítico a un procedimiento, el patrimonio a información, el proyecto a cálculo predictivo y el resultado a mera comunicación."
+    },
+    {
+      "id": "p-003",
+      "type": "paragraph",
+      "text": "Este primer número, dedicado al tema <em>Universal Knowledge in the Age of AI</em>, reúne contribuciones teóricas, históricas, críticas y proyectuales que interrogan el legado de Palladio en la relación entre conocimiento universal y tradiciones locales, entre método clásico e innovación tecnológica, entre regla y variación, tomando el dibujo, la medida y la representación como instrumentos críticos. Este editorial no pretende resumirlas, sino explicitar el marco en el que se sitúa la revista: evaluar la inteligencia artificial generativa no con el entusiasmo ni con el temor que acompañan su difusión, sino con los mismos criterios de verificabilidad, medida y responsabilidad que la tradición palladiana puso en el fundamento del dibujo."
+    },
+    {
+      "id": "p-004",
+      "type": "paragraph",
+      "text": "Las ocho contribuciones de este número desarrollan ese marco a lo largo de varias líneas."
+    },
+    {
+      "id": "p-005",
+      "type": "paragraph",
+      "text": "La primera concierne a la genealogía y la fortuna del lenguaje arquitectónico de Palladio. David Hemsoll abre el volumen interrogando a Palladio «en el tiempo», entre pasados ficticios y futuros imaginarios, es decir, cómo cada época ha construido su propio Palladio. Paolo Clini vuelve a la basílica de <em>Fanum Fortunae</em>, el único edificio que Vitruvio afirma haber proyectado, para rastrear su descendencia hasta Palladio y reconstruir una genealogía de la arquitectura clásica. Alberto Sdegno examina la relación entre Palladio y Canaletto en Venecia, en el umbral entre realidad e imaginación. Dos contribuciones amplían después la mirada más allá de Europa: Amir Abbas Mansoori Mehr sigue la traducción del conocimiento arquitectónico en el Irán moderno a través de la pedagogía Beaux-Arts, entre Palladio y Persépolis; Pedro P. Palazzo compara las formas de representar el espacio en la China y la Italia de los siglos XIV y XV. Lo que emerge es un Palladio entendido no como un estilo que exportar, sino como un método traducido y transformado en el contacto con otras tradiciones: un caso concreto de la relación entre conocimiento universal y culturas locales que está en el centro de este número."
+    },
+    {
+      "id": "p-006",
+      "type": "paragraph",
+      "text": "David Moreno-García y Albert Samper utilizan el escaneado láser terrestre para comparar la geometría ideal y la realidad construida en catedrales góticas. En ambos casos, el levantamiento hace medible la distancia entre modelo y obra, entre regla y construcción: la misma distancia que este editorial toma como lugar del juicio."
+    },
+    {
+      "id": "p-007",
+      "type": "paragraph",
+      "text": "La tercera línea aborda directamente el tema del volumen. Ricardo Alvarez-Diaz, «entre la medida y la máquina», cuestiona la pertinencia de las metodologías palladianas en la era de la inteligencia artificial, en diálogo directo con las cuestiones tratadas en estas páginas. El número incluye además una contribución sobre las comunidades patrimoniales: Viviana Matrangola interpreta el límite como principio de cuidado y de responsabilidad. En el marco de la Convención de Faro (Consejo de Europa, 2005), la contribución asigna a las comunidades patrimoniales un papel activo, como muestran las experiencias de Apulia allí discutidas. Es también un recordatorio oportuno para este editorial: la trazabilidad del juicio es, en última instancia, una forma de responsabilidad compartida."
+    },
+    {
+      "id": "h-02",
+      "type": "heading",
+      "level": 2,
+      "text": "Por qué Palladio, por qué ahora"
+    },
+    {
+      "id": "p-008",
+      "type": "paragraph",
+      "text": "Hablar hoy del dibujo de arquitectura ante la inteligencia artificial generativa corre constantemente el riesgo de deslizarse hacia un terreno técnico (qué software, qué algoritmos, qué resultados) que eclipsa lo que realmente está en juego, que es historiográfico antes que tecnológico. La cuestión no es si una máquina puede producir imágenes verosímiles de edificios, pregunta que ya ha recibido en gran medida una respuesta afirmativa, sino si el dibujo, en la tradición disciplinar que va de Alberti a Palladio y llega hasta la cultura proyectual contemporánea, ha sido alguna vez reducible a la producción de una imagen. Tratar el dibujo como una mera técnica ejecutiva equivale ya a haber decidido, implícitamente, que la IA generativa puede sustituirlo sin residuo, puesto que lo puramente técnico es, por definición, automatizable."
+    },
+    {
+      "id": "p-009",
+      "type": "paragraph",
+      "text": "Este ensayo parte de la hipótesis opuesta: que el dibujo ha sido históricamente también, y sobre todo, un instrumento de pensamiento, y que es esta dimensión, y no su resolución visual, la que debe interrogarse críticamente en la comparación con los sistemas generativos."
+    },
+    {
+      "id": "p-010",
+      "type": "paragraph",
+      "text": "Recurrir a Palladio responde a una razón metodológica precisa. Palladio representa uno de los casos mejor documentados de la historia de la disciplina en el que un sistema completo de reglas, medida, proporción y tipología convive con un margen declarado de adaptación al caso específico, sin que uno anule al otro. Esta coexistencia de regla y variación es exactamente lo que el debate contemporáneo sobre la IA generativa tiene dificultades para enfocar, oscilando entre un algoritmo puramente mecánico y una creatividad artificial indistinguible de la humana. El ensayo procede en seis pasos: recuerda el fundamento humanista del dibujo como instrumento de medida y de pensamiento (§1); lee el tratado de Palladio como una operación de selección y normalización de un corpus, análoga a la curación de un conjunto de datos (§2); reconstruye la formalización computacional del sistema de Palladio como gramática generativa y la noción de espacio de diseño que de ella deriva (§3); identifica la licencia como el punto en el que la analogía deja de sostenerse (§4); compara esta lógica con las mediaciones introducidas por las herramientas digitales y los modelos generativos (§5); y propone, por último, un protocolo crítico y una inversión pedagógica (§6)."
+    },
+    {
+      "id": "h-03",
+      "type": "heading",
+      "level": 2,
+      "text": "1. El dibujo como pensamiento: <em>lineamenta</em>, medida, proyección"
+    },
+    {
+      "id": "p-011",
+      "type": "paragraph",
+      "text": "La distinción de Alberti entre <em>lineamenta</em> y <em>materia</em>, formulada en <em>De re aedificatoria</em>, proporciona el fundamento histórico de la lectura aquí propuesta. Para Alberti, un edificio tiene una doble naturaleza: un proyecto conceptual, los <em>lineamenta</em>, que establece su forma, sus proporciones y la disposición de las partes con independencia de la materia, la «regla transmisible», y una realización material que da sustancia física a ese proyecto (Alberti, 1485/1955; 1485/1966)."
+    },
+    {
+      "id": "p-012",
+      "type": "paragraph",
+      "text": "A partir del Renacimiento, el paso de la cultura arquitectónica manuscrita a la impresa introdujo nuevas condiciones para reproducir y transmitir el proyecto. La posibilidad de difundir dibujos y textos en copias idénticas favoreció la sistematización de las reglas arquitectónicas, sentando las bases de las interpretaciones actuales de la obra de Palladio mediante gramáticas formales (Carpo, 2001). En 1519, la <em>Carta a León X</em>, que expresa el pensamiento de Rafael y fue redactada con la colaboración de Baldassare Castiglione, distingue con claridad el dibujo del arquitecto del del pintor. El arquitecto representa la realidad medible mediante plantas, alzados y secciones, conservando las proporciones reales. El texto excluye por tanto los escorzos y las reducciones perspectivas propios de la representación pictórica, pues de una línea escorzada no puede derivarse ninguna medida real (Di Teodoro, 2020). El dibujo de arquitectura emerge así como instrumento de conocimiento y de transmisión del proyecto, fundado en la mensurabilidad y la verificabilidad. No es casual que la <em>Carta</em> sea una de las primeras atestaciones del término «orden» aplicado a las columnas: el paso del <em>genus</em> vitruviano al <em>ordo</em> marca la transformación de las variedades de columnas en un sistema codificado de proporciones y de reglas compositivas y constructivas (Thoenes, 1998)."
+    },
+    {
+      "id": "p-013",
+      "type": "paragraph",
+      "text": "El dibujo hace visible el pensamiento todavía no formado: esta es su dimensión eidética. En un sentido más estricto y disciplinar, el término designa la capacidad del dibujo de hacer visible, y por tanto disponible para el análisis, un pensamiento que, antes de su traducción gráfica, carece de forma definida. Esta lectura encuentra un sólido fundamento teórico en el análisis de Robin Evans del dibujo proyectivo como dispositivo cognitivo autónomo, capaz, mediante sus tres geometrías, de producir relaciones espaciales que ninguna descripción verbal previa contenía ya de forma explícita: para Evans, el dibujo no transmite una espacialidad concebida en otro lugar, sino que la constituye en su propio hacerse (Evans, 1995). Esta dimensión eidética distingue el dibujo de arquitectura de la mera notación técnica. Estrechamente ligada a la dimensión eidética está la función heurística del dibujo: su capacidad de producir descubrimientos que el proyectista no había previsto antes de dibujar. Quien levanta un edificio antiguo o estudia gráficamente las proporciones de una fachada descubre a menudo que es el dibujo, antes que la observación preliminar o el cálculo teórico, el que revela una relación geométrica imprevista. Esta heurística no debe confundirse con la generación aleatoria de variantes: el descubrimiento heurístico en el dibujo manual se sitúa siempre dentro de una hipótesis que el proyectista está poniendo a prueba. Los estudios sobre la cognición proyectual han descrito esta dinámica como una «conversación reflexiva» con la situación (Schön, 1983) y como una dialéctica entre «ver como» y «ver que», mediante la cual el boceto devuelve al proyectista más información de la que deliberadamente se introdujo en él (Goldschmidt, 1991). Es esta reciprocidad, y no solo la capacidad de producir variantes, el verdadero criterio de comparación con los sistemas generativos."
+    },
+    {
+      "id": "h-04",
+      "type": "heading",
+      "level": 2,
+      "text": "2. ¿Qué distingue a un tratado de reglas compositivas de un modelo entrenado con un corpus?"
+    },
+    {
+      "id": "p-014",
+      "type": "paragraph",
+      "text": "Un modelo generativo (basado en lenguaje o en imágenes) produce resultados verosímiles mediante el muestreo de una distribución de probabilidad aprendida de un corpus de entrenamiento; un tratado como <em>I quattro libri dell’architettura</em> produce, a través del proyectista que lo aplica, variaciones tipológicas a partir de un conjunto finito de reglas, proporciones y precedentes seleccionados. Esta semejanza no es una intuición aislada: en 1978 George Stiny y William J. Mitchell tomaron al pie de la letra la propia afirmación de Palladio según la cual la variedad y la novedad nunca deben contradecir los preceptos del arte, y la tradujeron en una <em>gramática de formas</em> (<em>shape grammar</em>) capaz de generar la planta de la Villa Malcontenta mediante la aplicación recursiva de reglas explícitas (Stiny &amp; Mitchell, 1978a). Las preguntas de investigación que se plantearon, qué hace «palladiana» a una villa y hasta qué punto un sistema de reglas puede traducirse en un tipo arquitectónico, desplazan el foco del reconocimiento a la operación: un estilo deriva no solo de un conjunto de rasgos visuales, sino también de un conjunto de operaciones. Si un tratado del siglo XVI puede formalizarse como un sistema generativo de reglas, la pregunta que plantea este ensayo deja de ser meramente retórica."
+    },
+    {
+      "id": "p-015",
+      "type": "paragraph",
+      "text": "Es necesaria, sin embargo, una aclaración historiográfica. Palladio no es el único ni cronológicamente el primero en basar el proyecto en reglas explícitas: desde la tradición vitruviana hasta la <em>Regola delli cinque ordini d’architettura</em> (Barozzi da Vignola, 1562), la cultura del siglo XVI conoció procedimientos modulares aún más prescriptivos, mientras que el <em>Précis des leçons d’architecture</em> convertiría la combinatoria de elementos sobre una retícula en un método de enseñanza explícito (Durand, 1802–1805)."
+    },
+    {
+      "id": "p-016",
+      "type": "paragraph",
+      "text": "Lo que hace ejemplar el caso palladiano no es la prioridad absoluta, sino la coexistencia, dentro de un único corpus documentado por tratado, dibujos y edificios, de regla tipológica, sistema proporcional y variación motivada: por eso se ha convertido en el campo de pruebas privilegiado de la investigación en diseño computacional (Mitchell, 1990). Es en este sentido, y solo en este, en el que el título habla del «primer algoritmo». Palladio no inventa las reglas que transmite: las extrae, selecciona y sistematiza a partir de un corpus preexistente. En rigor, esta operación es curación de datos, y la historiografía más rigurosa lo confirma de manera indirecta."
+    },
+    {
+      "id": "p-017",
+      "type": "paragraph",
+      "text": "Rudolf Wittkower, en su estudio de las relaciones proporcionales en la arquitectura humanista, mostró hasta qué punto eran selectivos y normativos los criterios con los que Palladio armonizó las fuentes antiguas en un sistema coherente, e identificó la configuración de la planta como el carácter distintivo de las villas palladianas (Wittkower, 1949). Mario Carpo ha reconstruido cómo la cultura arquitectónica de la era de la imprenta dependía de la posibilidad de fijar <em>lineamenta</em> reproducibles e idénticos a distancia, tesis que, aplicada al caso palladiano, muestra que el tratado no describe la Antigüedad tal como fue, sino que ofrece una versión ya seleccionada y normalizada de ella, del mismo modo que un conjunto de datos de entrenamiento nunca es una muestra neutral de la realidad (Carpo, 2001, 2011)."
+    },
+    {
+      "id": "p-018",
+      "type": "paragraph",
+      "text": "Aquí, sin embargo, la analogía muestra su primer límite. Los conjuntos de datos con los que se entrenan los modelos de imágenes contemporáneos comprenden miles de millones de pares imagen-texto extraídos automáticamente de la web y filtrados con criterios estadísticos y no por el juicio de un autor: LAION-5B, uno de los más utilizados, contiene unos 5850 millones de pares imagen-texto (Schuhmann et al., 2022). El tratado es un corpus seleccionado por un autor que responde de él; el conjunto de datos es un corpus agregado del que nadie responde por completo. En este sentido, la diferencia de escala es ya una diferencia de naturaleza (Fig. 1)."
+    },
+    {
+      "id": "f-01",
+      "type": "figure",
+      "ref": "fig-1"
+    },
+    {
+      "id": "p-019",
+      "type": "paragraph",
+      "text": "Palladio hereda y especializa la concepción albertiana mediante una práctica del dibujo que opera en tres registros: el levantamiento, la reconstrucción conjetural y el tipo, abstraído de casos particulares y transferible a nuevos programas. El análisis proporcional que Wittkower realizó sobre este corpus, primero en su estudio sistemático de los principios arquitectónicos de la época humanista (1949) y después en el marco de las actividades del Centro Internazionale di Studi di Architettura Andrea Palladio (CISA), fundado en Vicenza en 1958, mostró cómo esta triple operación estaba guiada por relaciones armónicas derivadas de la tradición pitagórico-vitruviana y aplicadas de manera coherente en todo el corpus de las villas."
+    },
+    {
+      "id": "p-020",
+      "type": "paragraph",
+      "text": "Estudios posteriores cuestionaron esta tesis, al mostrar una discrepancia entre las dimensiones declaradas en el tratado y las de los edificios tal como fueron construidos (Howard &amp; Longair, 1982), discrepancia que, como veremos, forma parte integrante del argumento. <em>I quattro libri dell’architettura</em> suelen leerse como un catálogo de soluciones tipológicas de las que servirse para la emulación estilística. Esta lectura oscurece su componente más importante: el tratado no se limita a mostrar resultados, sino que expone el procedimiento que los generó. En el capítulo XX del primer libro («<em>De gli abusi</em>»), el propio Palladio afirma no haberse apartado nunca de las reglas universales del arte incluso allí donde introdujo variedad y novedad («<em>ancora che il variare e trovar cose nuove a tutti debba piacere, non si deve però far ciò contra i precetti dell’arte, e contra quello che la ragione ci dimostra</em>» [aunque la variación y la invención de cosas nuevas deban agradar a todos, no debe hacerse contra los preceptos del arte ni contra lo que la razón nos demuestra]; Palladio, 1570, I, XX), afirmación metodológica que George Stiny y William Mitchell tomaron al pie de la letra en 1978, convirtiendo este mismo pasaje en la premisa de su <em>gramática de formas</em>."
+    },
+    {
+      "id": "h-05",
+      "type": "heading",
+      "level": 2,
+      "text": "3. La <em>Gramática palladiana</em>: del estilo descrito al estilo generado"
+    },
+    {
+      "id": "p-021",
+      "type": "paragraph",
+      "text": "Sin embargo, el trabajo de Stiny y Mitchell importa más allá de la interpretación de la arquitectura de Palladio. La cuestión es más amplia: si un estilo arquitectónico puede representarse mediante un sistema finito de reglas generativas, entonces el saber proyectual contenido en un corpus histórico puede explicitarse, formalizarse y utilizarse no solo para analizar los edificios existentes, sino también para producir otros nuevos."
+    },
+    {
+      "id": "p-022",
+      "type": "paragraph",
+      "text": "Este enfoque pertenece a la teoría de las <em>gramáticas de formas</em>, introducidas por Stiny y Gips a comienzos de los años setenta como formalismo para generar y analizar configuraciones visuales. <em>Shape Grammars and the Generative Specification of Painting and Sculpture</em> es el precedente teórico inmediato (Stiny &amp; Gips, 1972); Stiny sistematizaría después el formalismo en <em>Pictorial and Formal Aspects of Shape and Shape Grammars</em> (Stiny, 1975) y en <em>Introduction to Shape and Shape Grammars</em> (Stiny, 1980), hasta la síntesis de <em>Shape: Talking about Seeing and Doing</em> (Stiny, 2006). La tesis de este ensayo no es que Palladio fuera un algoritmo. Se trata, más bien, de reconocer qué hay ya de procedimental y combinatorio en su método, lo que permite aislar con mayor precisión qué no lo es: la licencia, el error deliberado, el juicio crítico. De ahí la relectura del sistema proporcional de Palladio como reglas de producción."
+    },
+    {
+      "id": "p-023",
+      "type": "paragraph",
+      "text": "La demostración más completa de este mecanismo sigue siendo la gramática de formas de Stiny y Mitchell: un conjunto de reglas paramétricas que traduce directamente los cánones compositivos explícitos de Palladio en un procedimiento generativo capaz de reproducir los rasgos principales de la mayoría de las plantas dibujadas en los <em>Quattro libri</em> (Fig. 2)."
+    },
+    {
+      "id": "f-02",
+      "type": "figure",
+      "ref": "fig-2"
+    },
+    {
+      "id": "p-024",
+      "type": "paragraph",
+      "text": "La <em>Gramática palladiana</em> representa así el paso decisivo de la teoría general de las <em>gramáticas de formas</em> a su aplicación sistemática a la historia y al proyecto de arquitectura. El movimiento teórico fundamental del trabajo de Stiny y Mitchell consiste en pasar de una concepción descriptiva a una concepción generativa del estilo."
+    },
+    {
+      "id": "p-025",
+      "type": "paragraph",
+      "text": "Una clasificación tradicional podría definir la arquitectura de Palladio mediante propiedades observables: simetría; centralidad; recurrencia de proporciones específicas; presencia de logias y pórticos; jerarquía de las estancias; relaciones dimensionales específicas. Una <em>gramática de formas</em> funciona de otro modo. No se limita a establecer que una configuración dada posee estos rasgos; busca especificar las operaciones que generan tales configuraciones. El modelo puede resumirse así: forma inicial - aplicación de una regla - nueva configuración - aplicación de una regla - … - configuración final. La consecuencia teórica es significativa: el estilo se concibe no como un repertorio estático de formas, sino como un sistema de transformaciones."
+    },
+    {
+      "id": "p-026",
+      "type": "paragraph",
+      "text": "En la <em>Gramática palladiana</em>, las reglas operan principalmente sobre la planta. Mediante transformaciones sucesivas, definen la estructura geométrica, las subdivisiones internas, las relaciones entre estancias y los principales elementos arquitectónicos. La gramática es paramétrica, por lo que las reglas no producen necesariamente una única configuración, sino que pueden generar una familia de configuraciones variables. Esto introduce una distinción fundamental en la historia del diseño computacional: el modelo no representa un edificio, sino el espacio de las configuraciones posibles que pueden obtenerse mediante un conjunto de reglas. La regla en la villa palladiana es, por tanto, una estructura generativa, expresada mediante la relación entre orden y módulo y mediante la variación volumétrica. El sistema modular de Palladio funciona como una estructura generativa en sentido propio: una vez fijado el módulo, determina o restringe estrechamente una amplia gama de soluciones dimensionales. La gramática de Stiny y Mitchell mostró que el «espacio abierto» del sistema de Palladio es amplio pero no infinito, y que está definido con precisión por la estructura de las reglas aplicadas. Describir el módulo dimensional de Palladio como «inspiración clásica» es tan impreciso como describir un algoritmo como «la intuición del programador». El mismo mecanismo fue reconstruido por Lawrence Sass, primero en su tesis doctoral en el MIT y después en la conferencia ACADIA de 2001, comparando sistemáticamente las relaciones dimensionales de las estancias de Palladio con las reglas compositivas de las plantas, hasta construir elementos arquitectónicos paramétricos digitales derivados directamente de esas proporciones (Sass, 2000, 2001)."
+    },
+    {
+      "id": "p-027",
+      "type": "paragraph",
+      "text": "En un artículo publicado por separado, <em>Counting Palladian Plans</em>, Stiny y Mitchell aplicaron la combinatoria y las gramáticas de color para enumerar las soluciones que el sistema puede generar: diez soluciones distintas para una retícula de 3 × 3 y doscientas veinte para una de 5 × 3 (Stiny &amp; Mitchell, 1978b). Benrós, Duarte y Hanna (2012, p. 525) enumeran las nueve villas en las que se basa la gramática original: Malcontenta, Badoer, Zeno, Pisani, Emo, Saraceno, Ragona y Poiana sobre una retícula de 5 × 3, y Villa Angarano sobre una de 3 × 3. El trabajo de Sass extendió la misma lógica paramétrica a las villas de retícula 5 × 3 (Villa Poiana, Villa Zeno, Villa Thiene en Cicogna), construyendo una herramienta experimental en la que podían probarse distintas hipótesis para colmar las lagunas documentales."
+    },
+    {
+      "id": "p-028",
+      "type": "paragraph",
+      "text": "El hecho de que se desarrollaran gramáticas alternativas, como la gramática de subdivisión propuesta por Deborah Benrós, precisamente para comprobar si distintos sistemas de reglas pueden generar el mismo corpus confirma que el espacio de las posibilidades palladianas no es arbitrario, sino medible (Benrós et al., 2012). En la misma línea, Hersey y Freedman (1992) tradujeron a un programa informático las reglas derivadas de los <em>Quattro libri</em>, generando villas palladianas «posibles» y, de manera instructiva, algunas imposibles, y mostrando que la capacidad de producir variantes coherentes no coincide con la capacidad de reconocer su adecuación. El problema pasa así de la reconstrucción de un edificio a la combinatoria del espacio de diseño. Este desplazamiento es teóricamente significativo porque introduce la concepción del proyecto como <em>espacio de diseño</em>. La gramática permite distinguir al menos tres niveles (Fig. 3):"
+    },
+    {
+      "id": "f-03",
+      "type": "figure",
+      "ref": "fig-3"
+    },
+    {
+      "id": "l-001",
+      "type": "listitem",
+      "text": "<em>corpus histórico</em>: los edificios efectivamente realizados;"
+    },
+    {
+      "id": "l-002",
+      "type": "listitem",
+      "text": "<em>lenguaje generativo</em>: el conjunto de configuraciones admisibles según las reglas;"
+    },
+    {
+      "id": "l-003",
+      "type": "listitem",
+      "text": "<em>espacio de diseño</em>: todas las configuraciones teóricamente obtenibles mediante combinaciones de las reglas."
+    },
+    {
+      "id": "p-029",
+      "type": "paragraph",
+      "text": "La relación entre estos tres niveles es uno de los temas más fecundos de la investigación posterior. El corpus histórico no coincide necesariamente con la totalidad del lenguaje de la gramática: Palladio realizó solo algunas de las configuraciones que el sistema permitiría."
+    },
+    {
+      "id": "p-030",
+      "type": "paragraph",
+      "text": "En consecuencia, la gramática introduce implícitamente una distinción entre lo que Palladio proyectó y lo que el sistema compositivo de Palladio habría podido producir. Este paso es lo que hace que la <em>gramática de formas</em> sea pertinente para el diseño generativo contemporáneo. El problema que surge es inmediato: si una gramática puede generar muchas configuraciones, no todas son necesariamente buena arquitectura. Es preciso, por tanto, distinguir la capacidad generativa de la gramática de la evaluación del resultado. Stiny y Gips abordaron esta cuestión ya en 1978 en <em>An Evaluation of Palladian Plans</em>, proponiendo criterios de evaluación estética aplicados a los catálogos completos de plantas que pueden generarse sobre retículas de 3 × 3 y 5 × 3 (Stiny &amp; Gips, 1978). Se introduce así una separación conceptual que sigue siendo fundamental en la investigación contemporánea: generación y evaluación son cosas distintas. Una gramática define un espacio de posibilidades; otros criterios deben establecer qué soluciones son preferibles. La <em>Gramática palladiana</em> puede considerarse, por tanto, uno de los primeros ejemplos de una cadena conceptual que, en términos modernos, puede describirse así: <em>reglas - generación - evaluación - selección</em>."
+    },
+    {
+      "id": "h-06",
+      "type": "heading",
+      "level": 2,
+      "text": "4. El error como acto crítico: lo que el algoritmo no hace"
+    },
+    {
+      "id": "p-031",
+      "type": "paragraph",
+      "text": "El sistema de Palladio admite explícitamente, en circunstancias motivadas, desviaciones de la norma que el propio tratado no oculta. Estas licencias se presentan no como fallos de la regla, sino como el ejercicio de un juicio que la propia regla presupone. Estudios posteriores sobre gramáticas de formas, como el basado en una gramática de subdivisión alternativa, tuvieron que afrontar precisamente estos casos de desviación para comprobar si gramáticas distintas podían generar el mismo corpus de soluciones (Benrós et al., 2012), problema que sigue sin resolverse precisamente porque la licencia palladiana no puede codificarse de una vez por todas. El sistema de Palladio puede describirse como una estructura combinatoria: la comunidad investigadora de las gramáticas de formas ha reconocido la Gramática palladiana como la primera gramática arquitectónica completa de la historia de los estudios de diseño computacional. De ahí la hipótesis deliberadamente provocadora de un «algoritmo» palladiano <em>avant la lettre</em>."
+    },
+    {
+      "id": "p-032",
+      "type": "paragraph",
+      "text": "Pero es esencial no confundir esta estructura con la seriación mecánica que evoca el término «algoritmo»: mediante el juicio del proyectista, el sistema de Palladio selecciona qué variaciones son pertinentes para el caso específico, una selección que ninguna gramática de formas ha logrado hasta ahora formalizar por completo."
+    },
+    {
+      "id": "p-033",
+      "type": "paragraph",
+      "text": "El estudio de Sass (2001) parte de la observación de que la arquitectura construida de Palladio difiere sistemáticamente de la arquitectura ideal representada en los <em>Quattro libri</em> (Fig. 4), diferencias que los estudiosos han analizado durante generaciones para descubrir sus causas. En los modelos generativos contemporáneos, en cambio, la variabilidad del resultado está gobernada por parámetros estocásticos: en los modelos de lenguaje, la «temperatura», que modula la distribución de la que se muestrea el siguiente <em>token</em>; en los modelos de difusión, el ruido inicial (<em>seed</em>) y la intensidad de la guía textual (<em>guidance scale</em>) (Rombach et al., 2022). Los estudios que documentan el uso generativo de estos sistemas registran también sistemáticamente imágenes «fallidas», demasiado abstractas o demasiado literales, un resultado que depende de la configuración estocástica del muestreo y no de una evaluación de la circunstancia específica (Tan &amp; Luhrs, 2024)."
+    },
+    {
+      "id": "f-04",
+      "type": "figure",
+      "ref": "fig-4"
+    },
+    {
+      "id": "p-034",
+      "type": "paragraph",
+      "text": "El error intencional, y no la complejidad del sistema de reglas, es la verdadera línea divisoria epistémica. Un modelo generativo contemporáneo introduce variabilidad mediante un mecanismo estocástico: muestrea de una distribución de probabilidad aprendida. El sistema de Palladio, incluso en su formalización más rigurosa como gramática de formas, no genera variantes por muestreo aleatorio: cada aplicación de una regla presupone una decisión que, en la gramática de Stiny y Mitchell, toma el operador humano, y no un proceso aleatorio interno al sistema. La diferencia no es de grado, sino de naturaleza."
+    },
+    {
+      "id": "h-07",
+      "type": "heading",
+      "level": 2,
+      "text": "5. El dibujo como mediación: herramientas, convenciones, protocolos"
+    },
+    {
+      "id": "p-035",
+      "type": "paragraph",
+      "text": "Toda herramienta de dibujo media entre el pensamiento y la representación: las convenciones proyectivas ya lo hacían. El CAD vectorial y el BIM paramétrico introducen otras mediaciones declaradas; la IA generativa introduce un salto de otro tipo, al situarse como agente que propone y no como una herramienta meramente ejecutiva, dentro de lo que Carpo (2017) ha llamado un segundo giro digital, fundado ya no en la notación, sino en el procesamiento de grandes cantidades de datos (cf. Leach, 2022). En <em>An Algorithmic Approach to Palladio’s Design of Stairs</em> (Giovannini, 2023), Elisabetta Caterina Giovannini traduce las indicaciones sobre las escaleras del Libro I de los <em>Quattro libri dell’architettura</em> en reglas geométricas y algoritmos para el modelado paramétrico HBIM. Mediante el análisis de textos y dibujos, el estudio reconstruye las relaciones proporcionales entre peldaños, apoyos y vacíos centrales. El estudio implementa estas relaciones en Dynamo, el entorno de programación visual integrado en Revit, que permite construir algoritmos conectando nodos gráficos sin escribir código, automatizar operaciones y generar modelos paramétricos regidos por reglas geométricas y relaciones proporcionales. El artículo muestra la generación semiautomática de seis configuraciones de escaleras de caracol y ovales, adaptables a distintas dimensiones. La investigación examina además 38 plantas del Libro II, clasifica las escaleras que contienen y las compara con las soluciones teóricas. El corpus analizado no muestra escaleras de caracol con husillo central, en coherencia con la preferencia de Palladio por un vacío central que admita la luz. La principal aportación es hacer explícitas, verificables y reutilizables las reglas proporcionales de Palladio, sentando las bases de una biblioteca HBIM de elementos arquitectónicos para la investigación y la docencia. El método crea un protocolo mediado desde la fuente histórica hasta el modelo HBIM: el tratado se convierte en una base operativa para construir elementos digitales adaptables y reutilizables. El modelado asume así también una función interpretativa, que hace legible y verificable la lógica geométrica de las escaleras de Palladio. Los modelos generativos, en cambio, carecen de intencionalidad proporcional. Una gramática de formas hace explícito y verificable cada paso generativo; un modelo de difusión lo deja implícito en los pesos de una red neuronal, inaccesible a una inspección del mismo tipo. La verosimilitud de una fachada generada por un modelo contemporáneo deriva de la frecuencia de patrones similares en los datos de entrenamiento, no de un cálculo explícito que establezca la proporcionalidad. Las formalizaciones posibles de un corpus histórico son potencialmente muchas, pero cada una es declarada y refutable; la distribución aprendida por un modelo no lo es. Con todo, los flujos de trabajo recientes tienden a reintroducir el dibujo como restricción. Técnicas de condicionamiento como ControlNet permiten guiar un modelo de difusión con bordes, mapas de profundidad o líneas de perspectiva (Zhang et al., 2023): la geometría vuelve a situarse antes de la generación, y el modelo actúa sobre el renderizado, no sobre la estructura. Este desarrollo confirma, más que refuta, la tesis aquí defendida: la trazabilidad solo se recupera cuando el dibujo precede a la imagen."
+    },
+    {
+      "id": "p-036",
+      "type": "paragraph",
+      "text": "Un experimento de 2025 que empleó GPT-4o y Claude 3.5 Sonnet para la síntesis tridimensional de la Villa Rotonda y del Palazzo Porto a partir de las descripciones de los <em>Quattro libri</em> muestra que ambos sistemas generan con éxito las partes individuales del edificio, pero tienen dificultades para ensamblarlas según las relaciones espaciales requeridas (Huang &amp; Haridis, 2025). El hallazgo es elocuente: lo que falta no es capacidad combinatoria, sino control sobre las relaciones, que es precisamente lo que una gramática hace explícito. La línea divisoria se sitúa, por tanto, en otro lugar: en la capacidad de motivar una desviación de la regla como respuesta a una circunstancia, convirtiéndola en un acto de juicio trazable y no en un suceso estadísticamente verosímil."
+    },
+    {
+      "id": "p-037",
+      "type": "paragraph",
+      "text": "Los estudios sobre el uso de Midjourney en la práctica proyectual, como el de Tan y Luhrs (2024), documentan cómo el programa acelera la ideación y potencia el pensamiento divergente y convergente del arquitecto. El modelo generativo funciona como un espejo sin heurística: devuelve combinaciones no triviales de sus datos de entrenamiento, pero sin la relación de pregunta y respuesta que caracteriza el descubrimiento heurístico. La reflexión se centra en lo que realmente perdemos: no la unicidad del gesto, sino la responsabilidad del juicio. Una revisión sistemática publicada en 2026 sobre el uso de la IA generativa como socio conceptual en arquitectura, realizada según las directrices PRISMA sobre cuarenta estudios publicados entre 2015 y 2025, identifica un riesgo específico: no la sustitución del gesto gráfico, sino la erosión del compromiso reflexivo de los estudiantes cuando la IA actúa como sustituto y no como socio en la fase de ideación. Si se produce, la pérdida es epistémica: la responsabilidad del juicio se delega silenciosamente en un proceso que, por su naturaleza, no puede dar cuenta de ella (Stanimirovic et al., 2026). El problema tiene además una dimensión propiamente disciplinar. En la cultura del levantamiento y la representación del patrimonio, el valor documental de un dibujo depende de que declare sus fuentes, sus métodos y su grado de incertidumbre, principio que la <em>Carta de Londres</em> ha puesto en el fundamento de la visualización digital del patrimonio cultural (Denard, 2009). Una imagen generada que adopta la apariencia de un levantamiento sin serlo produce evidencia sin procedencia: un riesgo tanto más grave cuando se emplean sistemas generativos para reconstrucciones conjeturales."
+    },
+    {
+      "id": "h-08",
+      "type": "heading",
+      "level": 2,
+      "text": "6. Un protocolo crítico y una inversión pedagógica"
+    },
+    {
+      "id": "p-038",
+      "type": "paragraph",
+      "text": "Lo que queda tras esta doble deconstrucción no es un rechazo de la analogía entre tratado y algoritmo, sino una rehabilitación más precisa del modelo palladiano. Palladio emerge como un caso de estudio históricamente ejemplar, en el que regla, medida y variación motivada coexisten dentro de un único corpus documentado, y, hoy, como uno de los casos más estudiados en la investigación computacional y en el diseño basado en reglas. Su valor para el presente no reside en pretender que anticipó la inteligencia artificial, sino en la claridad con que muestra dónde termina un sistema de reglas y dónde empieza el juicio. Sobre esta base, se propone ensayar un protocolo crítico que evalúe los sistemas generativos por su capacidad de acoger la licencia y el juicio, y no por la cantidad o la novedad de las variantes que producen. La pregunta que debe plantearse a una herramienta generativa no es, por tanto, cuántas soluciones verosímiles puede generar, sino si cada solución puede remitirse a una regla, medirse con respecto a ella y, cuando se aparta de ella, justificarse por una circunstancia. Un protocolo para el uso crítico de los sistemas generativos no debería evaluar los resultados por su aparente originalidad, que en un proceso estocástico puede no ser más que un efecto del muestreo. Debería evaluarlos por la posibilidad de reconstruir, después de la generación, una cadena de razones que justifique su adopción: qué datos e instrucciones los produjeron, a qué regla responden, qué desviaciones introducen y quién asume la responsabilidad de aceptarlas. Este es el mismo principio de transparencia que la revisión sistemática citada identifica como condición necesaria para que la IA funcione como un verdadero socio crítico y no como sustituto de la reflexión (Stanimirovic et al., 2026). En términos operativos, el protocolo puede organizarse en cinco criterios (Fig. 5):"
+    },
+    {
+      "id": "f-05",
+      "type": "figure",
+      "ref": "fig-5"
+    },
+    {
+      "id": "l-004",
+      "type": "listitem",
+      "text": "<em>Procedencia</em>: declaración del modelo y de su versión, de las imágenes o datos de referencia, de los <em>prompts</em> y de los parámetros de generación, de modo que el proceso sea repetible. Esta declaración es ya también una obligación legal: el reglamento europeo sobre inteligencia artificial exige que los contenidos generados o manipulados por IA sean identificables como tales (Reglamento (UE) 2024/1689, art. 50)."
+    },
+    {
+      "id": "l-005",
+      "type": "listitem",
+      "text": "<em>Regla</em>: enunciado explícito de la regla compositiva o proporcional (módulo, orden, tipo, retícula) con respecto a la cual se evalúa el resultado, de modo que la conformidad no se juzgue por la apariencia."
+    },
+    {
+      "id": "l-006",
+      "type": "listitem",
+      "text": "<em>Medida</em>: verificación métrica y proyectiva del resultado en planta, alzado y sección, según el criterio de Rafael de la línea sin escorzo, antes de cualquier valoración estética."
+    },
+    {
+      "id": "l-007",
+      "type": "listitem",
+      "text": "<em>Desviación</em>: documentación de cada desviación aceptada respecto de la regla, con indicación de la circunstancia que la motiva; una desviación que no puede motivarse es un error, no una licencia."
+    },
+    {
+      "id": "l-008",
+      "type": "listitem",
+      "text": "<em>Responsabilidad</em>: atribución explícita de la decisión final a un autor, que responde de ella como de su propio dibujo."
+    },
+    {
+      "id": "p-039",
+      "type": "paragraph",
+      "text": "La inversión pedagógica resultante invierte la secuencia hoy más habitual en los talleres de proyectos. En lugar de partir de la imagen generada para racionalizarla después, los estudiantes parten del dibujo: levantan, redibujan y formalizan las reglas de un caso palladiano (módulo, orden, retícula, proporciones de las estancias) y utilizan luego el sistema generativo para producir variantes que verificar. Lo que se evalúa no es la imagen, sino el dosier de juicio que acompaña a cada variante aceptada o rechazada. En esta secuencia, la IA no sustituye la fase reflexiva, sino que la vuelve más exigente, actuando como <em>sparring partner</em> y no como sustituto (Stanimirovic et al., 2026). <em>Palladianist</em> pretende construir su propia experimentación sobre este modelo."
+    },
+    {
+      "id": "h-09",
+      "type": "heading",
+      "level": 2,
+      "text": "Conclusiones"
+    },
+    {
+      "id": "p-040",
+      "type": "paragraph",
+      "text": "La IA generativa no amenaza el método proyectual tradicional: lo obliga, por primera vez con comparable claridad, a declarar lo que siempre ha sido. El camino seguido aquí ha atravesado una secuencia deliberadamente incómoda: reconocer en Palladio un sistema de reglas comparable a un conjunto de datos curado, ya formalizado como gramática generativa en 1978; aislar en el módulo y el orden un mecanismo cuantificable dentro de su propio espacio combinatorio; detener la analogía exactamente en el punto en que deja de sostenerse, la licencia: un punto que hoy encuentra también confirmación empírica, tanto en la dificultad de los modelos multimodales para gobernar las relaciones espaciales de un edificio palladiano como en el declive del compromiso reflexivo de los estudiantes cuando la IA sustituye, en lugar de apoyar, la fase de ideación. Desde los <em>lineamenta</em> de Alberti hasta la formalización computacional de las reglas de Palladio de Stiny y Mitchell, pasando por los experimentos con modelos multimodales sobre la Villa Rotonda y el Palazzo Porto, emerge la misma confirmación: no es la complejidad del sistema de reglas, sino la trazabilidad de la desviación motivada lo que distingue el método clásico del cálculo algorítmico. Esta trazabilidad es la garantía crítica sobre la que puede construirse un uso desencantado, pero no derrotista, de la IA generativa en la arquitectura. En un momento en que el acceso a la información crece más deprisa que la capacidad de interpretarla, <em>Palladianist</em> reivindica el papel de la investigación científica, del dibujo y de la cultura del proyecto como instrumentos esenciales para dar forma al futuro. No basta con digitalizar el patrimonio o automatizar procesos: hay que construir modelos culturales capaces de gobernar la transformación tecnológica sin renunciar a la profundidad histórica, a la complejidad del pensamiento ni a la responsabilidad del proyecto. El desafío contemporáneo no es elegir entre tradición e innovación, sino fundar una nueva autoridad del conocimiento en la era de la inteligencia artificial. Desde esta perspectiva, Palladianist pretende operar como una plataforma crítica, editorial y científica dedicada a construir un futuro de conciencia digital, en el que la tecnología vuelva a ser un instrumento de la cultura y no un sustituto del pensamiento."
+    }
+  ],
+  "figures": {
+    "fig-1": {
+      "caption": "Fig. 1. Tratado y modelo generativo: dos secuencias comparadas. La analogía se rompe en la causa declarada de la variación. Elaboración gráfica del autor.",
+      "alt": "Diagrama que compara dos secuencias de cinco pasos: el tratado de Palladio y la gramática de formas, que termina en la licencia como desviación motivada, y un modelo de IA generativa, que termina en una fluctuación sin causa."
+    },
+    "fig-2": {
+      "caption": "Fig. 2. Derivación esquemática de una planta sobre una retícula de 5 × 3 según la lógica generativa de la <em>Gramática palladiana</em>. Diagrama didáctico original del autor.",
+      "alt": "Cinco plantas esquemáticas que muestran la derivación paso a paso de una villa sobre una retícula de 5 × 3: retícula, eje y salón central, estancias, muros y aberturas, y logia columnada en la fachada."
+    },
+    "fig-3": {
+      "caption": "Fig. 3. Corpus histórico, lenguaje generativo y espacio de diseño. Elaboración gráfica del autor a partir de datos de Stiny y Mitchell (1978b) y Benrós et al. (2012).",
+      "alt": "Tres elipses concéntricas: el corpus histórico de las villas de Palladio dentro del lenguaje generativo de la gramática, a su vez contenido en el espacio de diseño más amplio de todas las configuraciones posibles."
+    },
+    "fig-4": {
+      "caption": "Fig. 4. A. Palladio, Villa Foscari («La Malcontenta»), planta y alzado, <em>I quattro libri dell’architettura</em>, libro II, p. 50. Getty Research Institute (dominio público).",
+      "alt": "Página 50 del Libro II de los Quattro libri de Palladio: xilografía de la planta y del alzado frontal de la Villa Foscari, La Malcontenta, con su pórtico jónico elevado y el texto italiano original debajo."
+    },
+    "fig-5": {
+      "caption": "Fig. 5. El protocolo crítico de cinco criterios y la secuencia de la inversión pedagógica. Elaboración gráfica del autor.",
+      "alt": "Cinco tarjetas que enumeran un protocolo crítico para sistemas generativos: procedencia, regla, medida, desviación y responsabilidad, sobre una secuencia que describe una inversión pedagógica."
+    }
+  }
+}

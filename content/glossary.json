@@ -19,6 +19,14 @@
     {"en": "plan / elevation / section", "it": "pianta / prospetto / sezione", "es": "planta / alzado / sección"},
     {"en": "generative AI", "it": "IA generativa", "es": "IA generativa"},
     {"en": "dataset", "it": "dataset", "es": "conjunto de datos (dataset)"},
-    {"en": "The Four Books of Architecture", "it": "I Quattro Libri dell'Architettura", "es": "Los cuatro libros de arquitectura"}
+    {"en": "The Four Books of Architecture", "it": "I Quattro Libri dell'Architettura", "es": "Los cuatro libros de arquitectura"},
+    {"en": "survey (architectural)", "it": "rilievo", "es": "levantamiento"},
+    {"en": "grid", "it": "griglia", "es": "retícula"},
+    {"en": "room", "it": "ambiente", "es": "estancia"},
+    {"en": "designer", "it": "progettista", "es": "proyectista"},
+    {"en": "heritage communities", "it": "comunità patrimoniali", "es": "comunidades patrimoniales"},
+    {"en": "traceability", "it": "tracciabilità", "es": "trazabilidad"},
+    {"en": "provenance", "it": "provenienza", "es": "procedencia"},
+    {"en": "dataset curation", "it": "cura del dataset", "es": "curación de datos"}
   ]
 }

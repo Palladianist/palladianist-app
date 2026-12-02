@@ -9,8 +9,10 @@ const issue = issues[0];
 const arts = issue.articles.map((id) => loadArticle(id));
 const today = new Date().toISOString().slice(0, 10);
 const calls = listCalls().filter((c) => (c.dates.find((d) => d.key)?.date || '') >= today);
-const fmt = (d) => new Date(d + 'T12:00:00Z').toLocaleDateString(lang === 'it' ? 'it-IT' : 'en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
-const titleOf = (a) => (lang === 'it' && a.text.it?.title) || a.meta?.title || a.id;
+const LOCALE = { en: 'en-GB', it: 'it-IT', es: 'es-ES' };
+const fmt = (d) => new Date(d + 'T12:00:00Z').toLocaleDateString(LOCALE[lang], { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
+const titleOf = (a) => (lang !== 'en' && a.text[lang]?.title) || a.meta?.title || a.id;
+const linkLang = (a) => (a.text[lang] ? lang : 'en');
 ---
 <Base title={`Palladianist — ${t.latest}`} lang={lang}>
   <header class="topbar"><div class="wrap">
@@ -34,11 +36,12 @@ const titleOf = (a) => (lang === 'it' && a.text.it?.title) || a.meta?.title || a
           <h1 class="title">{issue.title?.[lang] || issue.title?.en}</h1>
         </div>
       </div>
+      {t.partialNote && <p class="notice">{t.partialNote}</p>}
       <div class="kicker" style="margin-top:12px">{t.contents}</div>
       <nav class="toc">
         {arts.map((a) => (
-          <a href={`/${lang}/articles/${a.id}/`}>
-            <div class="meta">{a.meta?.section?.[lang] || ''}</div>
+          <a href={`/${linkLang(a)}/articles/${a.id}/`}>
+            <div class="meta">{a.meta?.section?.[lang] || a.meta?.section?.en || ''}</div>
             <div class="t">{titleOf(a)}</div>
             <div class="meta">{(a.meta?.authors || []).map((x) => `${x.given} ${x.family}`).join(', ')}</div>
           </a>

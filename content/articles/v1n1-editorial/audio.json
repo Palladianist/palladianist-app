@@ -2,7 +2,8 @@
   "articleId": "v1n1-editorial",
   "disclaimer": {
     "en": "AI-generated audio overview of the article, reviewed by the editors. Synthetic voices.",
-    "it": "Sintesi audio generata con AI a partire dall'articolo e rivista dalla redazione. Voci sintetiche."
+    "it": "Sintesi audio generata con AI a partire dall'articolo e rivista dalla redazione. Voci sintetiche.",
+    "es": "Resumen en audio generado con IA a partir del artículo y revisado por la redacción. Voces sintéticas. Disponible por ahora solo en inglés e italiano."
   },
   "episodes": [
     {

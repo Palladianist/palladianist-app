@@ -26,5 +26,15 @@
   },
   "podcast_brief": {
     "status": "draft"
+  },
+  "translation_es": {
+    "status": "draft",
+    "model": "Claude",
+    "reviewedBy": null,
+    "reviewedOn": null,
+    "note": "Borrador IA; pasa a reviewed tras la revisión de un hablante nativo (apply_review.py)."
+  },
+  "faq_es": {
+    "status": "draft"
   }
 }

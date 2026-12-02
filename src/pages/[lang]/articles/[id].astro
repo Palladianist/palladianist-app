@@ -35,8 +35,10 @@ const bib = `@article{${(m.authors?.[0]?.family || 'x').toLowerCase()}${m.year}$
   volume  = {${m.volume}}, number = {${m.number}}, year = {${m.year}},
   pages   = {${(m.pages || '').replace('–', '--')}}${m.doi ? `,\n  doi     = {${m.doi}}` : ''}
 }`;
-const byAuthor = (m.authors || []).some((x) => (a.review.translation_it?.reviewedBy || '').includes(x.family));
-const notice = lang !== 'en' ? t.aiNotice.replace('{by}', byAuthor ? "dall'autore" : 'dalla redazione').replace('{date}', new Date(a.review.translation_it?.reviewedOn || Date.now()).toLocaleDateString('it-IT', { day: 'numeric', month: 'long', year: 'numeric' })) : '';
+const LOCALE = { en: 'en-GB', it: 'it-IT', es: 'es-ES' };
+const rv = a.review[`translation_${lang}`] || {};
+const byAuthor = (m.authors || []).some((x) => (rv.reviewedBy || '').includes(x.family));
+const notice = lang !== 'en' ? t.aiNotice.replace('{by}', byAuthor ? t.byAuthor : t.byEditors).replace('{date}', new Date(rv.reviewedOn || Date.now()).toLocaleDateString(LOCALE[lang], { day: 'numeric', month: 'long', year: 'numeric' })) : '';
 const canonical = m.ojsUrl || undefined;
 ---
 <Base title={`${strip(title)} — Palladianist`} lang={lang} description={strip(abstract[0] || '')} canonical={canonical}
@@ -51,7 +53,7 @@ const canonical = m.ojsUrl || undefined;
   </div></header>
 
   <main class="wrap" style="padding-top:20px">
-    <div class="kicker">VOL. {m.volume} · N. {m.number} · {m.section?.[lang]}</div>
+    <div class="kicker">VOL. {m.volume} · N. {m.number} · {m.section?.[lang] || m.section?.en}</div>
     <h1 class="title" set:html={title} />
     <p style="font-family:var(--font-text);font-size:18px;margin:4px 0">{authors}{m.authors?.[0]?.affiliation && <span style="color:var(--muted)"> · {m.authors[0].affiliation}</span>}</p>
     <div class="meta">
@@ -60,7 +62,7 @@ const canonical = m.ojsUrl || undefined;
       <span>{m.dates?.published}</span>
     </div>
 
-    {ep && <p style="margin:14px 0"><button class="btn" id="listen" type="button">▶ {t.listen} · {Math.round(ep.durationSec / 60)} {t.min}</button></p>}
+    {ep && <p style="margin:14px 0"><button class="btn" id="listen" type="button">▶ {t.listen} · {Math.round(ep.durationSec / 60)} {t.min}{ep.lang !== lang ? ` · ${ep.lang.toUpperCase()}` : ''}</button></p>}
     {notice && <p class="notice">{notice}</p>}
 
     <div class="tabs" role="tablist">
@@ -120,7 +122,7 @@ const canonical = m.ojsUrl || undefined;
     <section id="tab-info" class="panel" role="tabpanel" aria-labelledby="b-info" hidden>
       <dl style="font-size:15px;line-height:1.6;margin-top:20px">
         <dt class="kicker">{t.issue}</dt><dd>Vol. {m.volume}, n. {m.number} ({m.year}), pp. {m.pages}</dd>
-        <dt class="kicker">{t.section}</dt><dd>{m.section?.[lang]}</dd>
+        <dt class="kicker">{t.section}</dt><dd>{m.section?.[lang] || m.section?.en}</dd>
         <dt class="kicker">Received · Accepted · Published</dt><dd>{m.dates?.received} · {m.dates?.accepted} · {m.dates?.published}</dd>
         <dt class="kicker">{t.license}</dt><dd><a href={m.license?.url}>{m.license?.code}</a></dd>
         {a.audio.disclaimer?.[lang] && <><dt class="kicker">Audio</dt><dd>{a.audio.disclaimer[lang]}</dd></>}

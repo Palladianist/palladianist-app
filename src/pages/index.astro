@@ -3,8 +3,8 @@ import Base from '../layouts/Base.astro';
 ---
 <Base title="Palladianist">
   <script is:inline>
-    var l = (navigator.language || 'en').slice(0, 2) === 'it' ? 'it' : 'en';
+    var c = (navigator.language || 'en').slice(0, 2); var l = (c === 'it' || c === 'es') ? c : 'en';
     location.replace('/' + l + '/');
   </script>
-  <noscript><p><a href="/en/">English</a> · <a href="/it/">Italiano</a></p></noscript>
+  <noscript><p><a href="/en/">English</a> · <a href="/it/">Italiano</a> · <a href="/es/">Español</a></p></noscript>
 </Base>
