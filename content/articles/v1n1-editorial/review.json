@@ -28,13 +28,13 @@
     "status": "draft"
   },
   "translation_es": {
-    "status": "draft",
-    "model": "Claude",
-    "reviewedBy": null,
-    "reviewedOn": null,
-    "note": "Borrador IA; pasa a reviewed tras la revisión de un hablante nativo (apply_review.py)."
+    "status": "reviewed",
+    "reviewedBy": "Joaquín Ángel Martínez Moya",
+    "reviewedOn": "2026-12-04"
   },
   "faq_es": {
-    "status": "draft"
+    "status": "reviewed",
+    "reviewedBy": "Joaquín Ángel Martínez Moya",
+    "reviewedOn": "2026-12-04"
   }
 }
