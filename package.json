@@ -6,7 +6,9 @@
   "scripts": {
     "dev": "astro dev",
     "build": "astro build",
-    "preview": "astro preview"
+    "preview": "astro preview",
+    "cap:sync": "astro build && cap sync ios",
+    "cap:add:ios": "cap add ios"
   },
   "dependencies": {
     "@fontsource/barlow": "^5.3.0",
@@ -14,6 +16,11 @@
     "@fontsource/eb-garamond": "^5.3.0",
     "@fontsource/im-fell-english": "^5.3.0",
     "@fontsource/im-fell-english-sc": "^5.3.0",
-    "astro": "^7.4.11"
+    "astro": "^7.4.11",
+    "@capacitor/core": "^9.0.0",
+    "@capacitor/ios": "^9.0.0"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^9.0.0"
   }
 }

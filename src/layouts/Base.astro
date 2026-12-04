@@ -22,8 +22,15 @@ const { title, lang = 'en', description = '', canonical, alternates = {} } = Ast
   {Object.entries(alternates).map(([l, href]) => <link rel="alternate" hreflang={l} href={href} />)}
   <meta name="theme-color" content="#1B2A4A" />
   <link rel="manifest" href="/manifest.webmanifest" />
+  <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png" />
 </head>
 <body>
   <slot />
+  <script is:inline>
+    // Service worker solo sul web (non nell'app nativa, dove i file sono già inclusi)
+    if ('serviceWorker' in navigator && /^https?:$/.test(location.protocol) && location.hostname !== 'localhost') {
+      navigator.serviceWorker.register('/sw.js').catch(() => {});
+    }
+  </script>
 </body>
 </html>

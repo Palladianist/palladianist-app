@@ -35,3 +35,14 @@ scripts/                  pipeline editoriale
 5. Revisione in `review.json`: in app compare solo ciò che è `reviewed` o `published`.
 
 Regole: l'originale inglese è la versione di record; ogni contenuto AI è etichettato e rivisto; nessun tracciamento degli utenti.
+
+## App iOS (Capacitor) – build in cloud senza Mac
+
+Il workflow `.github/workflows/ios-testflight.yml` (GitHub → Actions → Run workflow) costruisce il sito (Astro), genera il progetto iOS con Capacitor, applica `scripts/ios-patch.sh` (audio in background, esportazione, icona) e carica la build su TestFlight con firma automatica.
+
+Segreti da creare in GitHub (Settings → Secrets and variables → Actions → New repository secret). Non vanno mai condivisi in chat:
+- `ASC_KEY_ID`: ID della chiave API di App Store Connect
+- `ASC_ISSUER_ID`: Issuer ID (pagina Utenti e accessi → Integrazioni → Chiavi)
+- `ASC_KEY_P8`: contenuto del file `AuthKey_XXXX.p8` (ruolo della chiave: Admin o App Manager; la firma automatica crea il certificato di distribuzione gestito da Apple)
+
+Il bundle ID è `org.palladianist.read`, il team `6SMDDKR6TS`. La cartella `ios/` è generata a ogni build (è in `.gitignore`). Offline sul web: `public/sw.js`; nell'app nativa i file sono inclusi nel pacchetto. Icona di partenza: `resources/icon-1024.png` (originale, da sostituire con quella definitiva se esiste).
