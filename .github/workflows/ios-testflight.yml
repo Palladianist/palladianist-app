@@ -30,6 +30,9 @@ jobs:
           npm ci
           npm run build
 
+      - name: Collegamenti per l'app nativa (solo nella versione iOS)
+        run: node scripts/native-links.mjs
+
       - name: Progetto iOS (Capacitor)
         run: |
           if [ ! -d ios ]; then npx cap add ios; fi
