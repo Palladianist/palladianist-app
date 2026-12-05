@@ -1,0 +1,9 @@
+{
+  "appId": "org.palladianist.read",
+  "appName": "Palladianist",
+  "webDir": "dist",
+  "backgroundColor": "#F6F1E7",
+  "ios": {
+    "contentInset": "never"
+  }
+}
