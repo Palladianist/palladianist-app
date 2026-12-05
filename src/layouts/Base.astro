@@ -32,5 +32,39 @@ const { title, lang = 'en', description = '', canonical, alternates = {} } = Ast
       navigator.serviceWorker.register('/sw.js').catch(() => {});
     }
   </script>
+  <script is:inline>
+    // Solo nell'app nativa: barra "indietro" nelle pagine interne e gesto di scorrimento dal bordo sinistro
+    (function () {
+      var native = (window.Capacitor && typeof window.Capacitor.isNativePlatform === 'function' && window.Capacitor.isNativePlatform()) || location.protocol === 'capacitor:';
+      if (!native) return;
+      var segs = location.pathname.split('/').filter(function (x) { return x && x !== 'index.html'; });
+      var isHome = segs.length <= 1 && segs[0] !== 'privacy';
+      if (isHome) return;
+      var back = function () {
+        if (history.length > 1) history.back(); else location.href = '/index.html';
+      };
+      var labels = { it: 'Indietro', es: 'Atrás', en: 'Back' };
+      var label = labels[(document.documentElement.lang || 'en').slice(0, 2)] || labels.en;
+      var bar = document.createElement('button');
+      bar.type = 'button';
+      bar.setAttribute('aria-label', label);
+      bar.textContent = '\u2039 ' + label;
+      bar.style.cssText = 'display:flex;align-items:center;width:100%;min-height:44px;padding:calc(env(safe-area-inset-top) + 4px) 16px 4px;border:0;border-bottom:1px solid rgba(246,241,231,.25);background:#1B2A4A;color:#F6F1E7;font:600 17px/1 "Barlow Condensed","Arial Narrow",sans-serif;letter-spacing:.04em;text-align:left;cursor:pointer;';
+      bar.addEventListener('click', back);
+      document.body.insertBefore(bar, document.body.firstChild);
+      // gesto: scorrimento verso destra partendo dal bordo sinistro
+      var x0 = null, y0 = 0;
+      document.addEventListener('touchstart', function (e) {
+        var t = e.touches[0];
+        if (t.clientX < 28) { x0 = t.clientX; y0 = t.clientY; } else { x0 = null; }
+      }, { passive: true });
+      document.addEventListener('touchend', function (e) {
+        if (x0 === null) return;
+        var t = e.changedTouches[0];
+        if (t.clientX - x0 > 70 && Math.abs(t.clientY - y0) < 60) back();
+        x0 = null;
+      }, { passive: true });
+    })();
+  </script>
 </body>
 </html>
