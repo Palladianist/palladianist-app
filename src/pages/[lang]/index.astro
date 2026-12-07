@@ -1,6 +1,6 @@
 ---
 import Base from '../../layouts/Base.astro';
-import { LANGS, listIssues, loadArticle, listCalls } from '../../lib/content.js';
+import { LANGS, listIssues, loadArticle, listCalls, listDrawings } from '../../lib/content.js';
 import { T } from '../../lib/i18n.js';
 export function getStaticPaths() { return LANGS.map((lang) => ({ params: { lang } })); }
 const { lang } = Astro.params; const t = T[lang];
@@ -12,6 +12,8 @@ const calls = listCalls().filter((c) => (c.dates.find((d) => d.key)?.date || '')
 const LOCALE = { en: 'en-GB', it: 'it-IT', es: 'es-ES' };
 const fmt = (d) => new Date(d + 'T12:00:00Z').toLocaleDateString(LOCALE[lang], { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
 const titleOf = (a) => (lang !== 'en' && a.text[lang]?.title) || a.meta?.title || a.id;
+const drawings = listDrawings();
+const COL = { en: { name: 'One Drawing. Why?', lead: 'A column by the Advisory Board: one drawing, and the reasons for choosing it.' }, it: { name: 'Un disegno. Perché?', lead: 'Una rubrica dell’Advisory Board: un disegno e le ragioni per cui è stato scelto.' }, es: { name: 'Un disegno. Perché?', lead: 'Una sección del Advisory Board: un dibujo y las razones de su elección.' } }[lang];
 const linkLang = (a) => (a.text[lang] ? lang : 'en');
 ---
 <Base title={`Palladianist — ${t.latest}`} lang={lang}>
@@ -48,6 +50,19 @@ const linkLang = (a) => (a.text[lang] ? lang : 'en');
         ))}
       </nav>
     </div>
+    {drawings.length > 0 && <div class="card" style="margin-top:18px">
+      <div class="kicker">{COL.name}</div>
+      <p style="font-family:var(--font-text);font-size:17px;color:var(--muted);margin:6px 0 10px">{COL.lead}</p>
+      <nav class="toc">
+        {drawings.map((d) => (
+          <a href={`/${lang}/disegno/${d.id}/`}>
+            <img src={d.meta.image.page} alt={d.meta.image.alt} loading="lazy" style="width:100%;height:auto;border-radius:4px;margin-bottom:8px" />
+            <div class="t" set:html={(d.text[lang] || Object.values(d.text)[0]).subtitle || (d.text[lang] || Object.values(d.text)[0]).title} />
+            <div class="meta">{d.meta.author.given} {d.meta.author.family}</div>
+          </a>
+        ))}
+      </nav>
+    </div>}
   </main>
   <footer class="site wrap">Palladianist. The Future of Drawing · ISSN 2845-7129 · INTBAU Italia APS · Open Access</footer>
 </Base>

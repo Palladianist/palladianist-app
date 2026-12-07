@@ -1,0 +1,104 @@
+---
+import Base from '../../../layouts/Base.astro';
+import { LANGS, listDrawings } from '../../../lib/content.js';
+import { T } from '../../../lib/i18n.js';
+
+export function getStaticPaths() {
+  const out = [];
+  for (const d of listDrawings()) for (const lang of LANGS) out.push({ params: { lang, id: d.id }, props: { d } });
+  return out;
+}
+const { lang, id } = Astro.params;
+const { d } = Astro.props;
+const t = T[lang];
+const m = d.meta;
+const bodyLang = d.text[lang] ? lang : Object.keys(d.text)[0];
+const doc = d.text[bodyLang];
+const L = {
+  en: { col: 'One Drawing. Why?', questions: 'Questions and answers', intro: 'Introduction', concl: 'Conclusion', about: 'About the author', zoomIn: 'Zoom in', zoomOut: 'Zoom out', open: 'Enlarge the drawing',
+        notice: 'The full text is currently available in Italian only; the English version is in preparation.' },
+  it: { col: 'Un disegno. Perché?', questions: 'Domande e risposte', intro: 'Introduzione', concl: 'Conclusione', about: 'Nota sull’autore', zoomIn: 'Ingrandisci', zoomOut: 'Riduci', open: 'Ingrandisci il disegno', notice: '' },
+  es: { col: 'Un disegno. Perché?', questions: 'Preguntas y respuestas', intro: 'Introducción', concl: 'Conclusión', about: 'Sobre la autora', zoomIn: 'Ampliar', zoomOut: 'Reducir', open: 'Ampliar el dibujo',
+        notice: 'El texto completo está disponible por ahora solo en italiano; la versión en español está en preparación.' }
+}[lang];
+const strip = (h) => h.replace(/<[^>]+>/g, '');
+const abstract = lang === 'en' ? m.en.abstract : (doc.abstract || '');
+const keywords = lang === 'en' ? m.en.keywords : (doc.keywords || m.en.keywords);
+const author = `${m.author.given} ${m.author.family}`;
+const title = doc.title;
+const subtitle = doc.subtitle || '';
+const img = m.image;
+---
+<Base title={`${strip(title)}${subtitle ? ' · ' + subtitle : ''} — Palladianist`} lang={lang} description={strip(abstract)}>
+  <header class="topbar"><div class="wrap">
+    <a class="brand-block" href={`/${lang}/`} aria-label={t.home}><span class="brand"><span>P</span>alladianist</span><span class="tagline">The Future of Drawing</span><span class="issn">ISSN 2845-7129</span></a>
+    <nav class="lang" aria-label="Language">
+      {LANGS.map((l) => l === lang ? <span aria-current="true">{l.toUpperCase()}</span> : <a href={`/${l}/disegno/${id}/`}>{l.toUpperCase()}</a>)}
+    </nav>
+  </div></header>
+
+  <main class="wrap" style="padding-top:20px">
+    <div class="kicker">{L.col}</div>
+    <figure id="opening" style="margin:12px 0 18px">
+      <button type="button" id="open-zoom" aria-label={L.open}><img src={img.page} alt={img.alt} width={img.width} height={img.height} style="width:100%;height:auto" /></button>
+      <figcaption set:html={img.caption} />
+    </figure>
+    <h1 class="title" set:html={title} />
+    {subtitle && <p style="font-family:var(--font-display);font-size:22px;line-height:1.25;margin:2px 0 8px">{subtitle}</p>}
+    <p style="font-family:var(--font-text);font-size:18px;margin:4px 0">{author}<span style="color:var(--muted)"> · {m.author.affiliation}</span></p>
+    <div class="meta">
+      <span>{t.doiPending}</span>
+      <span><a href={m.license.url}>{m.license.code}</a></span>
+    </div>
+    {L.notice && bodyLang !== lang && <p class="notice">{L.notice}</p>}
+
+    <section class="panel prose">
+      {abstract && <>
+        <div class="kicker" style="margin-top:18px">{t.abstract}</div>
+        <p class="abstract">{abstract}</p>
+      </>}
+      <p style="font-family:var(--font-meta);font-size:14px;color:var(--muted)">{t.keywords}: {keywords.join(' · ')}</p>
+
+      {doc.qa.map((x) => <>
+        <h2 set:html={x.q} />
+        {x.a.map((p) => <p set:html={p} />)}
+      </>)}
+
+      <h2>{t.references}</h2>
+      <div class="refs">{doc.references.map((r) => <p set:html={r} />)}</div>
+
+      <h2>{L.about}</h2>
+      <p set:html={doc.aboutAuthor} />
+      <p style="font-family:var(--font-meta);font-size:14px;color:var(--muted)">{m.author.affiliation}<br /><a href={`mailto:${m.author.email}`}>{m.author.email}</a> · <a href={m.author.orcid}>ORCID</a></p>
+    </section>
+  </main>
+
+  <footer class="site wrap">Palladianist. The Future of Drawing · ISSN 2845-7129 · INTBAU Italia APS · Open Access</footer>
+
+  <dialog class="zoom2" id="zoom2" aria-label={L.open}>
+    <div class="zoom2-bar">
+      <form method="dialog"><button aria-label="Close">✕</button></form>
+      <button type="button" id="z-out" aria-label={L.zoomOut}>−</button>
+      <button type="button" id="z-in" aria-label={L.zoomIn}>+</button>
+    </div>
+    <div class="zoom2-scroll" id="z-scroll"><img id="z-img" src={img.full} alt={img.alt} /></div>
+  </dialog>
+
+  <style is:global>
+    dialog.zoom2 { width:100vw; height:100vh; max-width:none; max-height:none; margin:0; border:none; padding:0; background:#121C33; overflow:hidden; }
+    dialog.zoom2[open] { display:flex; flex-direction:column; }
+    .zoom2-bar { display:flex; gap:10px; padding:calc(env(safe-area-inset-top) + 10px) 12px 10px; }
+    .zoom2-bar form { margin:0; }
+    .zoom2-bar button { min-width:var(--tap); min-height:var(--tap); border-radius:22px; border:none; background:rgba(246,241,231,.16); color:#F6F1E7; font-size:22px; }
+    .zoom2-scroll { flex:1; overflow:auto; -webkit-overflow-scrolling:touch; touch-action:pan-x pan-y pinch-zoom; }
+    .zoom2-scroll img { display:block; width:100%; max-width:none; height:auto; background:#fff; }
+  </style>
+  <script is:inline>
+    const dlg = document.getElementById('zoom2'), img = document.getElementById('z-img');
+    let scale = 1;
+    const apply = () => { img.style.width = (scale * 100) + '%'; };
+    document.getElementById('open-zoom').addEventListener('click', () => { scale = 1; apply(); dlg.showModal(); });
+    document.getElementById('z-in').addEventListener('click', () => { scale = Math.min(scale * 1.6, 8); apply(); });
+    document.getElementById('z-out').addEventListener('click', () => { scale = Math.max(scale / 1.6, 1); apply(); });
+  </script>
+</Base>

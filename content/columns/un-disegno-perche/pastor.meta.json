@@ -1,0 +1,40 @@
+{
+  "id": "pastor",
+  "column": "un-disegno-perche",
+  "status": "reviewed",
+  "author": {
+    "given": "María del Pilar",
+    "family": "Pastor Altaba",
+    "affiliation": "Escuela Politécnica Superior, Universidad San Pablo-CEU, Madrid, España",
+    "email": "maria.pastoraltaba@ceu.es",
+    "orcid": "https://orcid.org/0000-0003-0593-3689"
+  },
+  "issue": "v1n1",
+  "license": {
+    "code": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "doi": null,
+  "rights": {
+    "case": "A",
+    "note": "Disegno realizzato dall’autrice (confermato da G. Amoruso il 7 dic 2026). Dichiarazione scritta da acquisire dal modulo di invio."
+  },
+  "image": {
+    "page": "/figures/disegno-pastor/pastor_1_1600.jpg",
+    "full": "/figures/disegno-pastor/pastor_1.jpg",
+    "width": 2824,
+    "height": 2259,
+    "alt": "Modello tridimensionale della sezione longitudinale della cupola di San Carlo alle Quattro Fontane, con diversi tracciati geometrici bidimensionali collocati nelle rispettive posizioni nello spazio di riferimento.",
+    "caption": "María del Pilar Pastor Altaba. <em>Il modello tridimensionale per l’analisi geometrica e costruttiva</em>. 2021. Tesi di dottorato XXXIII ciclo: <em>Disegno, geometria e costruzione: strutture centinate per la costruzione di cupole ovali barocche</em>. Università degli Studi Roma Tre. Immagine digitale (2824 × 2259 px), a p. 232, capitolo quarto della tesi («Analisi geometrica comparata per la rielaborazione digitale. Tra progetto e opera costruita»), e a p. 381, nella sezione Apparati della tesi."
+  },
+  "en": {
+    "abstract": "A drawing that brings together different themes through a three-dimensional representation of two-dimensional geometric traces establishes a connection between architectural drawing, as the theoretical component of design, and the construction process, as its practical implementation. Geometry acts as the common language linking these two dimensions, bridging architectural conception and physical realization.",
+    "keywords": [
+      "Geometric Analysis",
+      "Three-Dimensional Representation",
+      "Architectural Drawing",
+      "Historical Construction Techniques",
+      "Baroque Vaults"
+    ]
+  }
+}

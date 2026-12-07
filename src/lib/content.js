@@ -51,3 +51,18 @@ export function listCalls() {
     .map((f) => JSON.parse(fs.readFileSync(path.join(dir, f), 'utf-8')))
     .filter((c) => c.status === 'published');
 }
+
+// Rubrica "Un disegno. Perché?": un contributo = <id>.meta.json + <id>.<lingua>.json in content/columns/un-disegno-perche
+export function listDrawings() {
+  const dir = path.join(ROOT, 'columns', 'un-disegno-perche');
+  if (!fs.existsSync(dir)) return [];
+  return fs.readdirSync(dir).filter((f) => f.endsWith('.meta.json'))
+    .map((f) => {
+      const id = f.replace('.meta.json', '');
+      const meta = read(path.join(dir, f));
+      const text = {};
+      for (const l of LANGS) { const t = maybe(path.join(dir, `${id}.${l}.json`)); if (t) text[l] = t; }
+      return { id, meta, text };
+    })
+    .filter((d) => OK.includes(d.meta.status) && Object.keys(d.text).length > 0);
+}
