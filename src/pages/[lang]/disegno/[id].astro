@@ -16,18 +16,23 @@ const bodyLang = d.text[lang] ? lang : Object.keys(d.text)[0];
 const doc = d.text[bodyLang];
 const L = {
   en: { col: 'One Drawing. Why?', questions: 'Questions and answers', intro: 'Introduction', concl: 'Conclusion', about: 'About the author', zoomIn: 'Zoom in', zoomOut: 'Zoom out', open: 'Enlarge the drawing',
-        notice: 'The full text is currently available in Italian only; the English version is in preparation.' },
-  it: { col: 'Un disegno. Perché?', questions: 'Domande e risposte', intro: 'Introduzione', concl: 'Conclusione', about: 'Nota sull’autore', zoomIn: 'Ingrandisci', zoomOut: 'Riduci', open: 'Ingrandisci il disegno', notice: '' },
-  es: { col: 'Un disegno. Perché?', questions: 'Preguntas y respuestas', intro: 'Introducción', concl: 'Conclusión', about: 'Sobre la autora', zoomIn: 'Ampliar', zoomOut: 'Reducir', open: 'Ampliar el dibujo',
-        notice: 'El texto completo está disponible por ahora solo en italiano; la versión en español está en preparación.' }
+        notice: 'The full text is currently available in Italian only; the English version is in preparation.',
+        ai: 'AI-assisted translation of the Italian original, published by the editors and not yet reviewed by the author. The reference text is the Italian original.' },
+  it: { col: 'Un disegno. Perché?', questions: 'Domande e risposte', intro: 'Introduzione', concl: 'Conclusione', about: 'Nota sull’autore', zoomIn: 'Ingrandisci', zoomOut: 'Riduci', open: 'Ingrandisci il disegno', notice: '', ai: '' },
+  es: { col: 'Un dibujo. ¿Por qué?', questions: 'Preguntas y respuestas', intro: 'Introducción', concl: 'Conclusión', about: 'Sobre la autora', zoomIn: 'Ampliar', zoomOut: 'Reducir', open: 'Ampliar el dibujo',
+        notice: 'El texto completo está disponible por ahora solo en italiano; la versión en español está en preparación.',
+        ai: 'Traducción asistida por IA del original italiano, publicada por la redacción y todavía no revisada por la autora. El texto de referencia es el original en italiano.' }
 }[lang];
 const strip = (h) => h.replace(/<[^>]+>/g, '');
 const abstract = lang === 'en' ? m.en.abstract : (doc.abstract || '');
+const alt = doc.alt || img_alt();
+function img_alt() { return m.image.alt; }
 const keywords = lang === 'en' ? m.en.keywords : (doc.keywords || m.en.keywords);
 const author = `${m.author.given} ${m.author.family}`;
 const title = doc.title;
 const subtitle = doc.subtitle || '';
 const img = m.image;
+const caption = doc.caption || m.image.caption;
 ---
 <Base title={`${strip(title)}${subtitle ? ' · ' + subtitle : ''} — Palladianist`} lang={lang} description={strip(abstract)}>
   <header class="topbar"><div class="wrap">
@@ -40,8 +45,8 @@ const img = m.image;
   <main class="wrap" style="padding-top:20px">
     <div class="kicker">{L.col}</div>
     <figure id="opening" style="margin:12px 0 18px">
-      <button type="button" id="open-zoom" aria-label={L.open}><img src={img.page} alt={img.alt} width={img.width} height={img.height} style="width:100%;height:auto" /></button>
-      <figcaption set:html={img.caption} />
+      <button type="button" id="open-zoom" aria-label={L.open}><img src={img.page} alt={alt} width={img.width} height={img.height} style="width:100%;height:auto" /></button>
+      <figcaption set:html={caption} />
     </figure>
     <h1 class="title" set:html={title} />
     {subtitle && <p style="font-family:var(--font-display);font-size:22px;line-height:1.25;margin:2px 0 8px">{subtitle}</p>}
@@ -51,6 +56,7 @@ const img = m.image;
       <span><a href={m.license.url}>{m.license.code}</a></span>
     </div>
     {L.notice && bodyLang !== lang && <p class="notice">{L.notice}</p>}
+    {doc.aiTranslation && <p class="notice">{L.ai}</p>}
 
     <section class="panel prose">
       {abstract && <>
@@ -81,7 +87,7 @@ const img = m.image;
       <button type="button" id="z-out" aria-label={L.zoomOut}>−</button>
       <button type="button" id="z-in" aria-label={L.zoomIn}>+</button>
     </div>
-    <div class="zoom2-scroll" id="z-scroll"><img id="z-img" src={img.full} alt={img.alt} /></div>
+    <div class="zoom2-scroll" id="z-scroll"><img id="z-img" src={img.full} alt={alt} /></div>
   </dialog>
 
   <style is:global>

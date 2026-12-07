@@ -13,7 +13,7 @@ const LOCALE = { en: 'en-GB', it: 'it-IT', es: 'es-ES' };
 const fmt = (d) => new Date(d + 'T12:00:00Z').toLocaleDateString(LOCALE[lang], { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
 const titleOf = (a) => (lang !== 'en' && a.text[lang]?.title) || a.meta?.title || a.id;
 const drawings = listDrawings();
-const COL = { en: { name: 'One Drawing. Why?', lead: 'A column by the Advisory Board: one drawing, and the reasons for choosing it.' }, it: { name: 'Un disegno. Perché?', lead: 'Una rubrica dell’Advisory Board: un disegno e le ragioni per cui è stato scelto.' }, es: { name: 'Un disegno. Perché?', lead: 'Una sección del Advisory Board: un dibujo y las razones de su elección.' } }[lang];
+const COL = { en: { name: 'One Drawing. Why?', lead: 'A column by the Advisory Board: one drawing, and the reasons for choosing it.' }, it: { name: 'Un disegno. Perché?', lead: 'Una rubrica dell’Advisory Board: un disegno e le ragioni per cui è stato scelto.' }, es: { name: 'Un dibujo. ¿Por qué?', lead: 'Una sección del Advisory Board: un dibujo y las razones de su elección.' } }[lang];
 const linkLang = (a) => (a.text[lang] ? lang : 'en');
 ---
 <Base title={`Palladianist — ${t.latest}`} lang={lang}>

@@ -1,0 +1,70 @@
+{
+  "title": "One Drawing. Why?",
+  "subtitle": "Francesco Borromini, San Carlo alle Quattro Fontane, Rome, 1634–1644",
+  "keywords": [
+    "Geometric Analysis",
+    "Three-Dimensional Representation",
+    "Architectural Drawing",
+    "Historical Construction Techniques",
+    "Baroque Vaults"
+  ],
+  "aiTranslation": true,
+  "alt": "Three-dimensional model of the longitudinal section of the dome of San Carlo alle Quattro Fontane, with several two-dimensional geometric traces placed in their respective positions in the reference space.",
+  "caption": "María del Pilar Pastor Altaba. <em>Il modello tridimensionale per l’analisi geometrica e costruttiva</em> (The three-dimensional model for geometric and constructive analysis). 2021. Doctoral thesis, XXXIII cycle: <em>Disegno, geometria e costruzione: strutture centinate per la costruzione di cupole ovali barocche</em>. Università degli Studi Roma Tre. Digital image (2824 × 2259 px), on p. 232, fourth chapter of the thesis (“Analisi geometrica comparata per la rielaborazione digitale. Tra progetto e opera costruita”), and on p. 381, in the Appendices section of the thesis.",
+  "qa": [
+    {
+      "q": "Which drawing have you chosen?",
+      "a": [
+        "The three-dimensional model of the dome of San Carlo alle Quattro Fontane by Francesco Borromini. María del Pilar Pastor Altaba, 2021, digital work.",
+        "The model compares the two-dimensional graphic elaborations relating to the geometric construction known as the “by parts” method (Fontana, 1694) with the “chord” method, for the layout of the vertical longitudinal section of the dome of San Carlo alle Quattro Fontane. It is directly related to the horizontal layout of the oval, defined at the level of the springing."
+      ]
+    },
+    {
+      "q": "Why this drawing, out of all those you could have chosen?",
+      "a": [
+        "This drawing holds together three different analyses and three distinct lines of reasoning that belong to a single discourse on the construction process of the dome of San Carlino: graphic experimentation links drawing, geometry and construction.",
+        "The drawing brings together several concepts in the three-dimensional representation of two-dimensional geometric traces, placed in their respective positions in space. It connects drawing, understood as the theoretical component of the architectural project, with the construction process, as the practical phase of its realization. Geometry is the link between these two dimensions of the architectural project: the theoretical and the operational."
+      ]
+    },
+    {
+      "q": "Is it a hand drawing or a digital one? What role did the tool – the hand, the mouse, the software – play in the meaning of the drawing or in the choice of it?",
+      "a": [
+        "This type of representation is digital, but deliberately straddles traditional drawing (wire-frame, or wireframe) and true three-dimensional modelling. The series of drawings was, in any case, produced as the result of the graphic restitution of the point cloud obtained from the three-dimensional laser-scanning survey of the dome: this operation helps to understand the spatial and volumetric relationship between the different analyses of the geometric traces.",
+        "The image therefore brings together several elaborations developed in the process of graphic restitution in order to reconstruct geometrically the longitudinal section of the dome of San Carlo alle Quattro Fontane. Starting from the geometry of the oval in plan, at the level of the springing, the process links these horizontal configurations, tied to the systems of setting out, with the vertical ones, more easily associated with the construction techniques of the period, giving a unified picture of the geometric and constructive genesis of the dome."
+      ]
+    },
+    {
+      "q": "What does this drawing say about the relationship between tradition and innovation in the way you understand architecture?",
+      "a": [
+        "The drawing shows the longitudinal section of the dome of San Carlo alle Quattro Fontane and incorporates three different geometric constructions, directly linked to the techniques used in the construction process of the dome. The choice stems from the fact that it brings together three representative aspects addressed in the doctoral thesis.",
+        "The first highlights the conflict that arises when dealing with ovate forms whose geometric nature is unclear. In this field, the terms ellipse and oval may have been used interchangeably in many contexts (Migliari, 1995).",
+        "The second aspect highlights the relationship and integration between horizontal and vertical sections within a single representation: the three-dimensional survey made it possible to relocate in space the reciprocal position of the traces derived from the different analyses of the project drawings. In this way, the analyses do not have to be brought back to a single plane of representation, horizontal or vertical, but can be developed and related simultaneously, thanks to digital survey technologies, which provide an overall three-dimensional representation of the object of study (Ippoliti & Meschini, 2010).",
+        "The third and last aspect highlights the relationship between the geometric analyses and the construction techniques of the period, examining the systems of setting out used both to define the vaults geometrically and to configure the related centrings (centine), designed to support them and guide their shape during the different phases of the construction process. This relationship brings out the role of geometry not only in the formal conception of vaulted structures, but also in their concrete realization."
+      ]
+    },
+    {
+      "q": "What is your personal relationship with this drawing: did you make it yourself, come across it by chance, or receive it as a professional or scholarly inheritance?",
+      "a": [
+        "It is a drawing that I made myself and that, even if at first sight it may seem not very representative, because it is partial and focused on one specific topic among those addressed in the doctoral thesis to which it belongs, has in recent years prompted some conversations and discussions with colleagues, which have allowed me to develop new lines of thought on the subject it deals with."
+      ]
+    },
+    {
+      "q": "If you had to explain this drawing to someone with no technical training, how would you do it?",
+      "a": [
+        "I would like those who look at this drawing to understand that geometry is not only a tool for defining architectural form, but also a fundamental element for understanding its construction process. Through the overlay and spatial relocation of different geometric traces, the three-dimensional model makes legible the relationships between horizontal and vertical configurations, bringing out aspects that an isolated two-dimensional representation could hardly convey. In the case of the dome of San Carlo alle Quattro Fontane, this reading also makes it possible to compare different geometric interpretations and to deepen the relationship between the systems of setting out and historical construction techniques. The drawing thus becomes not only the result of a process of graphic restitution, but a tool of investigation and knowledge, capable of generating new reflections even on a monument that has been widely studied. Ultimately, what I would like to convey is that understanding the geometry of a piece of architecture also means coming closer to the logic of its construction."
+      ]
+    },
+    {
+      "q": "What would you like those who look at this drawing to understand before anything else?",
+      "a": [
+        "Even if the statement may seem somewhat bold, I believe that this drawing allows a natural advance in the course of research on a monument that is widely known and has already been analysed, theorized and studied from many points of view."
+      ]
+    }
+  ],
+  "references": [
+    "Fontana, C. (1694). <em>Templum Vaticanum et ipsius origo cum aedificiis maximè conspicuis antiquitùs, &amp; recèns ibidem constitutis</em>. Ex typographia Jo. Francisci Buagni.",
+    "Ippoliti, E., &amp; Meschini, A. (2010). Dal “modello 3D” alla “scena 3D”: Prospettive e opportunità per la valorizzazione del patrimonio culturale architettonico e urbano. <em>DISEGNARECON</em>, 3(6), 77–91. <a href=\"https://doi.org/10.6092/issn.1828-5961/2083\">https://doi.org/10.6092/issn.1828-5961/2083</a>",
+    "Migliari, R. (1995). Ellissi e ovali: Epilogo di un conflitto. <em>Palladio</em>, (16), 93–102."
+  ],
+  "aboutAuthor": "María del Pilar Pastor Altaba is Profesora Colaboradora Doctora (Assistant Professor) in the area of architectural representation at the Escuela Politécnica Superior of the Universidad CEU San Pablo in Madrid, where she has taught since 2022. She graduated in Architecture from the Universidad Politécnica de Madrid (2010) and earned her PhD in Architecture, Innovation and Heritage from Roma Tre University (2021), with research on geometry and its direct relationship with the construction techniques of Baroque oval domes. Her research focuses on digital survey, graphic restitution, and the documentation and enhancement of architectural heritage."
+}

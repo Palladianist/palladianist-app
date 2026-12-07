@@ -1,0 +1,70 @@
+{
+  "title": "Un dibujo. ¿Por qué?",
+  "subtitle": "Francesco Borromini, San Carlo alle Quattro Fontane, Roma, 1634–1644",
+  "keywords": [
+    "Francesco Borromini",
+    "Análisis geométrico",
+    "Representación tridimensional",
+    "Técnicas constructivas históricas",
+    "Bóvedas barrocas"
+  ],
+  "aiTranslation": true,
+  "alt": "Modelo tridimensional de la sección longitudinal de la cúpula de San Carlo alle Quattro Fontane, con varios trazados geométricos bidimensionales colocados en sus respectivas posiciones en el espacio de referencia.",
+  "caption": "María del Pilar Pastor Altaba. <em>Il modello tridimensionale per l’analisi geometrica e costruttiva</em> (El modelo tridimensional para el análisis geométrico y constructivo). 2021. Tesis doctoral, XXXIII ciclo: <em>Disegno, geometria e costruzione: strutture centinate per la costruzione di cupole ovali barocche</em>. Università degli Studi Roma Tre. Imagen digital (2824 × 2259 px), en la p. 232, capítulo cuarto de la tesis («Analisi geometrica comparata per la rielaborazione digitale. Tra progetto e opera costruita»), y en la p. 381, en la sección de Apéndices de la tesis.",
+  "qa": [
+    {
+      "q": "¿Qué dibujo ha elegido?",
+      "a": [
+        "El modelo tridimensional de la cúpula de San Carlo alle Quattro Fontane de Francesco Borromini. María del Pilar Pastor Altaba, 2021, elaboración digital.",
+        "El modelo compara las elaboraciones gráficas bidimensionales relativas a la construcción geométrica, llamada método «por partes» (Fontana, 1694), y al método «de la cuerda», para el trazado de la sección longitudinal vertical de la cúpula de San Carlo alle Quattro Fontane. Tiene relación directa con el trazado horizontal del óvalo, definido a la altura del arranque."
+      ]
+    },
+    {
+      "q": "¿Por qué precisamente este dibujo, entre todos los que podría haber elegido?",
+      "a": [
+        "Este dibujo reúne tres análisis distintos y tres razonamientos diferentes que forman parte de un discurso unitario sobre el proceso constructivo de la cúpula de San Carlino: la experimentación gráfica pone en relación dibujo, geometría y construcción.",
+        "El dibujo integra diversos conceptos en la representación tridimensional de trazados geométricos bidimensionales, colocados en sus respectivas posiciones en el espacio. Se pone en relación el dibujo, entendido como componente teórico del proyecto arquitectónico, y el proceso constructivo, como fase práctica de su realización. La geometría constituye el nexo de unión entre estas dos dimensiones del proyecto arquitectónico: la teórica y la operativa."
+      ]
+    },
+    {
+      "q": "¿Es un dibujo a mano o digital? ¿Qué papel ha tenido el instrumento –la mano, el ratón, el software– en el significado o en la elección del dibujo?",
+      "a": [
+        "Este tipo de representación es digital, pero deliberadamente a caballo entre el dibujo tradicional (de alambre, o wireframe) y el modelado tridimensional propiamente dicho. La serie de dibujos, no obstante, se elaboró como resultado de la restitución gráfica de la nube de puntos obtenida del levantamiento tridimensional de la cúpula mediante escáner láser: esta operación ayuda a comprender la relación espacial y volumétrica entre los distintos análisis de los trazados geométricos.",
+        "La imagen reúne, por tanto, diversas elaboraciones desarrolladas en el proceso de restitución gráfica para reconstruir geométricamente la sección longitudinal de la cúpula de San Carlo alle Quattro Fontane. A partir de la geometría del óvalo en planta, a la altura del arranque, el proceso pone en relación estas configuraciones horizontales, ligadas a los sistemas de trazado, con las verticales, más fácilmente asociables a las técnicas constructivas de la época, ofreciendo un cuadro unitario de la génesis geométrica y constructiva de la cúpula."
+      ]
+    },
+    {
+      "q": "¿Qué cuenta este dibujo sobre la relación entre tradición e innovación, en su manera de entender la arquitectura?",
+      "a": [
+        "El dibujo muestra la sección longitudinal de la cúpula de San Carlo alle Quattro Fontane e incorpora tres construcciones geométricas diferentes, directamente ligadas a las técnicas utilizadas en el proceso constructivo de la cúpula. La elección se debe a que reúne tres aspectos representativos abordados en la tesis doctoral.",
+        "El primero pone de relieve el conflicto que surge cuando se habla de formas ovaladas cuya naturaleza geométrica no está clara. En este ámbito, los términos elipse y óvalo pueden haberse intercambiado en muchos contextos (Migliari, 1995).",
+        "El segundo aspecto destaca la relación y la integración entre las secciones horizontales y verticales dentro de una única representación: el levantamiento tridimensional ha permitido recolocar en el espacio la posición recíproca de los trazados deducidos de los diversos análisis de los dibujos de proyecto. De este modo, los análisis no tienen que reducirse a un único plano de representación, horizontal o vertical, sino que pueden desarrollarse y ponerse en relación simultáneamente, gracias a las tecnologías digitales de levantamiento, que ofrecen una representación tridimensional global del objeto de estudio (Ippoliti y Meschini, 2010).",
+        "El tercero y último aspecto destaca la relación entre los análisis geométricos y las técnicas constructivas de la época, profundizando en los sistemas de trazado empleados tanto para definir geométricamente las bóvedas como para configurar las cimbras (centine) correspondientes, dispuestas para sostenerlas y guiar su forma en las distintas fases del proceso constructivo. Esta relación pone de manifiesto el papel de la geometría no solo en la concepción formal de las estructuras abovedadas, sino también en su concreta realización."
+      ]
+    },
+    {
+      "q": "¿Qué relación personal tiene con este dibujo: lo ha realizado usted, lo ha encontrado por casualidad, lo ha recibido como herencia profesional o de estudio?",
+      "a": [
+        "Es un dibujo que he realizado yo y que, aunque a primera vista pueda parecer poco representativo, por ser parcial y centrarse en un tema específico entre los tratados en la tesis doctoral a la que pertenece, ha suscitado en los últimos años algunas conversaciones y discusiones con colegas, que me han permitido desarrollar nuevos razonamientos sobre el tema del que trata."
+      ]
+    },
+    {
+      "q": "Si tuviera que explicar este dibujo a alguien sin ninguna formación técnica, ¿cómo lo haría?",
+      "a": [
+        "Querría que quien observa este dibujo comprendiera que la geometría no es solo un instrumento para definir la forma arquitectónica, sino también un elemento fundamental para comprender su proceso constructivo. Mediante la superposición y la recolocación espacial de diversos trazados geométricos, el modelo tridimensional hace legibles las relaciones entre configuraciones horizontales y verticales, poniendo de relieve aspectos que una representación bidimensional aislada difícilmente podría ofrecer. En el caso de la cúpula de San Carlo alle Quattro Fontane, esta lectura permite además comparar diferentes interpretaciones geométricas y profundizar en la relación entre los sistemas de trazado y las técnicas constructivas históricas. El dibujo se convierte así no solo en el resultado de un proceso de restitución gráfica, sino en un instrumento de investigación y de conocimiento, capaz de generar nuevas reflexiones incluso sobre un monumento ampliamente estudiado. En definitiva, lo que querría transmitir es que comprender la geometría de una arquitectura significa también acercarse a la lógica de su construcción."
+      ]
+    },
+    {
+      "q": "¿Qué le gustaría que comprendiera, ante todo, quien mira este dibujo?",
+      "a": [
+        "Aunque la afirmación pueda parecer algo atrevida, considero que este dibujo permite un avance natural en el camino de investigación sobre un monumento ampliamente conocido, ya analizado, teorizado y estudiado desde múltiples puntos de vista."
+      ]
+    }
+  ],
+  "references": [
+    "Fontana, C. (1694). <em>Templum Vaticanum et ipsius origo cum aedificiis maximè conspicuis antiquitùs, &amp; recèns ibidem constitutis</em>. Ex typographia Jo. Francisci Buagni.",
+    "Ippoliti, E., &amp; Meschini, A. (2010). Dal “modello 3D” alla “scena 3D”: Prospettive e opportunità per la valorizzazione del patrimonio culturale architettonico e urbano. <em>DISEGNARECON</em>, 3(6), 77–91. <a href=\"https://doi.org/10.6092/issn.1828-5961/2083\">https://doi.org/10.6092/issn.1828-5961/2083</a>",
+    "Migliari, R. (1995). Ellissi e ovali: Epilogo di un conflitto. <em>Palladio</em>, (16), 93–102."
+  ],
+  "aboutAuthor": "María del Pilar Pastor Altaba es Profesora Colaboradora Doctora en el área de Representación Arquitectónica de la Escuela Politécnica Superior de la Universidad CEU San Pablo de Madrid, donde imparte docencia desde 2022. Arquitecta por la Universidad Politécnica de Madrid (2010), obtuvo el doctorado en Arquitectura, Innovación y Patrimonio por la Università degli Studi Roma Tre (2021), con una investigación sobre la geometría y su relación directa con las técnicas constructivas de las cúpulas ovales barrocas. Su actividad investigadora se centra en el levantamiento digital, la restitución gráfica y la documentación y puesta en valor del patrimonio arquitectónico."
+}
