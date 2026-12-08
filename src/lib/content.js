@@ -62,7 +62,9 @@ export function listDrawings() {
       const meta = read(path.join(dir, f));
       const text = {};
       for (const l of LANGS) { const t = maybe(path.join(dir, `${id}.${l}.json`)); if (t) text[l] = t; }
-      return { id, meta, text };
+      const au = maybe(path.join(dir, `${id}.audio.json`));
+      const episodes = (au?.episodes || []).filter((e) => OK.includes(e.status) && e.file);
+      return { id, meta, text, audio: { disclaimer: au?.disclaimer || {}, episodes } };
     })
     .filter((d) => OK.includes(d.meta.status) && Object.keys(d.text).length > 0);
 }
